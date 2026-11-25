@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Last Check Mathe KA 1</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="ka1.css">
+<style>
+.jump{display:flex;flex-wrap:wrap;gap:.4rem}
+.jump a{font-size:.875rem;border:1px solid var(--rule);border-radius:4px;padding:.3rem .65rem;text-decoration:none;color:var(--ink);font-weight:600}
+.part{display:grid;gap:1.4rem}
+.part>h2{font-size:1.35rem;border-bottom:2px solid var(--ink);padding-bottom:.3rem}
+.err{display:grid;grid-template-columns:2rem minmax(0,1fr);gap:.2rem .6rem;align-items:start}
+.err b.n{display:grid;place-items:center;width:1.7rem;height:1.7rem;border:1.5px solid var(--ink);font-size:.875rem}
+.q{border:1px solid var(--rule);border-radius:4px;padding:.8rem;display:grid;gap:.55rem;min-width:0}
+.q .qn{font-size:.75rem;font-weight:700;color:var(--ink-2);letter-spacing:.04em;text-transform:uppercase}
+.opts{display:grid;gap:.4rem}
+.opts.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.opt{font:inherit;text-align:left;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:4px;padding:.55rem .7rem;cursor:pointer;min-width:0}
+.opt:disabled{cursor:default}
+.opt.right{background:var(--hl-g);border-color:transparent}
+.opt.wrong{background:var(--hl-r);border-color:transparent}
+.opt .ol{display:block;font-size:.75rem;font-weight:700;color:var(--ink-2)}
+.why{font-size:.9rem;border-left:3px solid var(--rule);padding-left:.7rem}
+.score{position:sticky;bottom:0;background:var(--paper);border-top:2px solid var(--ink);padding:.6rem 0 calc(.6rem + env(safe-area-inset-bottom,0px));font-weight:700;display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center;justify-content:space-between}
+.btn{font:inherit;font-weight:700;color:var(--paper);background:var(--ink);border:0;border-radius:4px;padding:.45rem .85rem;cursor:pointer}
+.sec{font-size:1.05rem;margin-top:.4rem}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header style="display:grid;gap:.45rem">
+    <p class="kicker">Mathe · Klausur Nr. 1 · heute</p>
+    <h1>Last Check vor der Arbeit</h1>
+    <p class="sub">Für 45 Minuten und die Mittagspause. Reihenfolge: <b>1</b> deine Fehler (5 Min) → <b>3</b> Ankreuz-Probe (20 Min) → bei Fehlern in <b>2</b> nachlesen.</p>
+    <nav class="jump"><a href="#fehler">1 Merkzettel</a><a href="#typen">2 Wenig geübte Typen</a><a href="#probe">3 Ankreuz-Probe</a></nav>
+  </header>
+
+  <!-- ================= TEIL 1 ================= -->
+  <section class="part" id="fehler"><h2>1 · Merkzettel</h2>
+
+    <section class="card"><h2>Deine 4 Fehler (in beiden Probe-KAs!)</h2>
+      <div class="err"><b class="n">1</b><div><span class="hr">± bei der Rücksubstitution.</span> So aufschreiben: \(u_1=9:\ x^2=9\Rightarrow x=\pm3\). Am Ende <b>alle</b> Nullstellen auflisten. Nur bei \(x^3=\dots\) gibt es eine einzige Lösung.</div></div>
+      <div class="err"><b class="n">2</b><div><span class="hr">„in y-Richtung“ vergessen.</span> Satz: „… mit dem Faktor 3 <b>in y-Richtung</b> streckt …“</div></div>
+      <div class="err"><b class="n">3</b><div><span class="hr">Grundgraph verwechselt</span> (1/x statt 1/x²). Regel: <b>gerade</b> Hochzahl → beide Äste oben. <b>Ungerade</b> → Äste gegenüber. Gilt auch für 1/xⁿ.</div></div>
+      <div class="err"><b class="n">4</b><div><span class="hr">Skizze zu flach.</span> Immer \(f(0)\) und einen Punkt zwischen den Nullstellen ausrechnen und einzeichnen.</div></div>
+      <div class="figs">
+        <figure><div data-plot="gx2"></div><figcaption>\(x^2\): beide oben</figcaption></figure>
+        <figure><div data-plot="gx3"></div><figcaption>\(x^3\): gegenüber</figcaption></figure>
+        <figure><div data-plot="ginv2"></div><figcaption>\(\frac1{x^2}\): beide oben</figcaption></figure>
+        <figure><div data-plot="ginv"></div><figcaption>\(\frac1x\): gegenüber</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="card"><h2>Alle Regeln auf einen Blick</h2>
+      <div class="tw"><table class="tbl">
+        <tr><th>Nullstellen</th><td>\(f(x)=0\). Keine Zahl ohne x → ausklammern + Nullprodukt. Nur \(x^4,x^2\), Zahl → \(u=x^2\), pq, zurück mit ±. pq: \(x=-\frac p2\pm\sqrt{(\frac p2)^2-q}\)</td></tr>
+        <tr><th>Ganzrational</th><td>nur x hoch 0, 1, 2, …; Zahl davor egal (√7 ok). Nicht: √x, x im Nenner, 2ˣ. Klammern ausmultiplizieren. Grad = höchste Hochzahl.</td></tr>
+        <tr><th>Verschieben</th><td>\(a\cdot f(x-b)+c\): a in y-Richtung strecken (Minus: an x-Achse spiegeln), \(x-2\) → 2 rechts, \(x+2\) → links, +c oben</td></tr>
+        <tr><th>Klammerform</th><td>Grad = Hochzahlen addieren. Klammer = 0 → Nullstelle, Hochzahl = Vielfachheit: gerade berührt, ungerade schneidet, 3 = Sattel</td></tr>
+        <tr><th>Globalverlauf</th><td>nur höchste Potenz: gerade → beide Enden gleich, ungerade → gegenüber; Minus davor dreht</td></tr>
+        <tr><th>Symmetrie</th><td>alle Hochzahlen gerade (Zahl = x⁰ gerade!) → y-Achse; alle ungerade → Ursprung; gemischt → keine. Brüche: \(f(-x)\) rechnen</td></tr>
+        <tr><th>Änderungsrate</th><td>mittlere: \(\frac{f(b)-f(a)}{b-a}\) · momentane: Intervalle +0,1 / +0,01 / +0,001, Zielwert</td></tr>
+      </table></div>
+    </section>
+
+    <section class="card"><h2>Antwortsätze zum Abschreiben</h2>
+      <ul>
+        <li><b>g(0):</b> „g(0) = 9, also schneidet der Graph die y-Achse in (0 | 9). Der Grad ist 4.“</li>
+        <li><b>Globalverlauf:</b> „Für x → −∞ gilt f(x) → +∞, für x → +∞ gilt f(x) → −∞.“</li>
+        <li><b>Verschieben:</b> „Man erhält den Graphen von g, indem man den Graphen von f mit dem Faktor 2 in y-Richtung streckt und um 3 nach unten verschiebt.“</li>
+        <li><b>Stein:</b> „Nach 2 s ist der Stein 60 m hoch.“ · „Die Geschwindigkeit beträgt 10 m/s (nach unten).“ Negative Zeit streichen.</li>
+      </ul>
+    </section>
+
+    <section class="card"><h2>In den letzten 5 Minuten prüfen</h2>
+      <ul><li>Überall ± nach Substitution?</li><li>„in y-Richtung“ dabei?</li><li>Skizzen: Nullstellen, f(0), Globalverlauf passen?</li><li>Antwortsätze mit Einheit?</li><li>Negative Zahlen in Klammern eingesetzt: \((-2)^2=4\)?</li></ul>
+      <p class="note">Am WTR vorher die dritte Wurzel suchen (für \(\sqrt[3]2\)).</p>
+    </section>
+  </section>
+
+  <!-- ================= TEIL 2 ================= -->
+  <section class="part" id="typen"><h2>2 · Aufgabentypen, die du kaum geübt hast</h2>
+
+    <section class="card"><h2>D und W angeben</h2>
+      <p><span class="hg">D:</span> Welche x sind verboten? Nenner = 0 und negative Zahl unter der Wurzel. Sonst D = ℝ. <span class="hg">W:</span> Graph im Kopf skizzieren, ablesen, wie weit er nach oben und unten geht.</p>
+      <div class="ex"><span>\(\sqrt{x+4}\): \(x+4\geq0\) → D = [−4; ∞). Wurzel ist nie negativ → W = [0; ∞).</span><span>\(\frac1{x-2}\): D = ℝ \ {2}, W = ℝ \ {0}.</span><span>\(-(x-1)^2+3\): nach unten offen, Scheitel (1|3) → D = ℝ, W = (−∞; 3].</span></div>
+      <p class="note">Eckig [ ]: Zahl gehört dazu. Rund ( ): nicht. Bei ∞ immer rund.</p>
+    </section>
+
+    <section class="card"><h2>Graph und Term zuordnen</h2>
+      <p><span class="hg">Ausschlussverfahren</span>, in dieser Reihenfolge prüfen:</p>
+      <ol><li><b>Globalverlauf:</b> beide Enden gleich oder gegenüber? oben oder unten?</li><li><b>y-Achse:</b> \(f(0)\) = Zahl ohne x.</li><li><b>Symmetrie</b> und <b>Nullstellen</b> (berühren/schneiden).</li></ol>
+      <p>Begründung: „f gehört zu B, weil der Grad gerade und a negativ ist (beide Enden unten) und f(0) = −1.“</p>
+    </section>
+
+    <section class="card"><h2>Symmetrie mit f(−x) bei Brüchen</h2>
+      <p>(−x) mit Klammer einsetzen, vereinfachen, vergleichen: gleich wie f(x) → y-Achse · gleich mit Minus → Ursprung · sonst keine.</p>
+      <div class="ex"><span>\(f(x)=\frac x{x^2+1}\): \(f(-x)=\frac{-x}{(-x)^2+1}=\frac{-x}{x^2+1}=-f(x)\) → punktsymmetrisch zum Ursprung.</span><span>\(f(x)=\frac1{x-1}\): \(f(-x)=\frac1{-x-1}\), passt zu keinem → keine Symmetrie.</span></div>
+    </section>
+
+    <section class="card"><h2>Änderungsrate aus Tabelle oder Graph</h2>
+      <p>Zwei Wertepaare nehmen: \(\frac{y_{\text{Ende}}-y_{\text{Anfang}}}{x_{\text{Ende}}-x_{\text{Anfang}}}\), Einheit „y pro x“.</p>
+      <div class="ex"><span><b>Tabelle:</b> t: 2 h → 15 °C, 6 h → 22 °C: \(\frac{22-15}{6-2}=1{,}75\) °C pro Stunde.</span><span><b>Graph:</b> zwei Punkte ablesen, z. B. (4|2) und (9|3): \(\frac{3-2}{9-4}=0{,}2\).</span></div>
+    </section>
+
+    <section class="card"><h2>Tangentensteigung ablesen</h2>
+      <p>An die Tangente ein <span class="hg">Steigungsdreieck</span> zeichnen: so viele nach rechts, so viele nach oben (nach unten = minus). Steigung = hoch durch rechts. Das ist die momentane Änderungsrate \(f'(a)\).</p>
+      <div data-plot="tan"></div>
+      <p class="note">Beispiel \(0{,}5x^2\) in P(2|2): 1 nach rechts, 2 nach oben → Steigung 2.</p>
+    </section>
+
+    <section class="card"><h2>„Untersuche, ob f(2) größer als … ist“</h2>
+      <ul><li><b>f(2) &gt; 10?</b> Einsetzen, vergleichen, Satz. Gleich heißt nicht größer.</li><li><b>„Es gibt ein x mit …“</b> → ein Beispiel reicht.</li><li><b>„Für alle x gilt …“</b> widerlegen → ein Gegenbeispiel reicht.</li><li><b>„Für welche x ist f(x) &gt; 50?“</b> → erst = lösen, dann an der Skizze ablesen.</li></ul>
+      <div class="ex"><span>\(f(x)=x^2-9\), „für alle x ist f(x) ≥ 0“? Falsch: \(f(0)=-9\).</span></div>
+    </section>
+
+    <section class="card"><h2>Näherungsweise Stellen mit f(x) = a</h2>
+      <p><b>Mit Graph:</b> waagerechte Linie auf Höhe a, Schnittpunkte, x ablesen. <b>Mit Term:</b> gleichsetzen, mit WTR lösen, „≈“ schreiben.</p>
+      <div class="ex"><span>\(x^2=2\Rightarrow x=\pm\sqrt2\approx\pm1{,}41\) · \(0{,}1x^3=5\Rightarrow x^3=50\Rightarrow x\approx3{,}68\)</span></div>
+    </section>
+
+    <section class="card"><h2>Term aus Graph (Klammerform)</h2>
+      <p>Nullstellen ablesen: schneidet → (x − Nullstelle), berührt → (x − Nullstelle)². Vorzeichen aus dem Globalverlauf, mit \(f(0)\) prüfen.</p>
+      <div class="ex"><span>Schneidet bei −2, berührt bei 1, durch (0|2): \((x+2)(x-1)^2\), Probe \(2\cdot1=2\) ✓</span></div>
+    </section>
+  </section>
+
+  <!-- ================= TEIL 3 ================= -->
+  <section class="part" id="probe"><h2>3 · Ankreuz-Probe</h2>
+    <p class="sub">30 Fragen, aufgebaut wie die Klausur. Antippen, du siehst sofort, ob es stimmt, und warum.</p>
+
+    <h3 class="sec">Aufgabe 1: Nullstellen</h3>
+    <div class="q" data-t="Nullstellen"><p class="qn">Frage 1</p><p>Erster Schritt bei \(2x^4-16x=0\)?</p><div class="opts">
+      <button class="opt" data-ok>2x ausklammern</button><button class="opt">Substitution u = x²</button><button class="opt">pq-Formel</button><button class="opt">durch x teilen</button></div>
+      <p class="why" hidden>Keine Zahl ohne x → ausklammern. Durch x teilen ist verboten, dann fehlt x = 0.</p></div>
+    <div class="q" data-t="Nullstellen"><p class="qn">Frage 2</p><p>\(2x\,(x^3-8)=0\). Welche Nullstellen?</p><div class="opts">
+      <button class="opt" data-ok>0 und 2</button><button class="opt">0, 2 und −2</button><button class="opt">nur 2</button><button class="opt">0 und 8</button></div>
+      <p class="why" hidden>\(2x=0\Rightarrow0\). \(x^3=8\Rightarrow x=2\). Hoch 3: nur eine Lösung, kein ±.</p></div>
+    <div class="q" data-t="Rücksubstitution"><p class="qn">Frage 3</p><p>\(x^4-29x^2+100\): Du hast \(u_1=25\), \(u_2=4\). Was sind die Nullstellen?</p><div class="opts">
+      <button class="opt">25 und 4</button><button class="opt">5 und 2</button><button class="opt" data-ok>−5, 5, −2, 2</button><button class="opt">±25 und ±4</button></div>
+      <p class="why" hidden>u war x²: \(x^2=25\Rightarrow\pm5\), \(x^2=4\Rightarrow\pm2\). Das ± ist dein Wiederholungsfehler!</p></div>
+    <div class="q" data-t="Rücksubstitution"><p class="qn">Frage 4</p><p>\(x^4-x^2-12\): \(u_1=4\), \(u_2=-3\). Nullstellen?</p><div class="opts">
+      <button class="opt" data-ok>−2 und 2</button><button class="opt">±2 und ±√3</button><button class="opt">4 und −3</button><button class="opt">keine</button></div>
+      <p class="why" hidden>\(x^2=4\Rightarrow\pm2\). \(x^2=-3\): keine Lösung, ein Quadrat ist nie negativ.</p></div>
+
+    <h3 class="sec">Aufgabe 2: Ganzrational?</h3>
+    <div class="q" data-t="Ganzrational"><p class="qn">Frage 5</p><p>Welche Funktion ist <b>nicht</b> ganzrational?</p><div class="opts">
+      <button class="opt">\(\sqrt2\,x^3-x\)</button><button class="opt">\(x^2(x-1)\)</button><button class="opt" data-ok>\(\frac3x+x\)</button><button class="opt">\(0{,}5x^4\)</button></div>
+      <p class="why" hidden>\(\frac3x=3x^{-1}\): negative Hochzahl. √2 vor dem x ist erlaubt.</p></div>
+    <div class="q" data-t="Ganzrational"><p class="qn">Frage 6</p><p>Grad von \(x^3\cdot(2x-x^2)\)?</p><div class="opts">
+      <button class="opt">3</button><button class="opt">4</button><button class="opt" data-ok>5</button><button class="opt">6</button></div>
+      <p class="why" hidden>Ausmultiplizieren: \(2x^4-x^5\). Höchste Hochzahl 5.</p></div>
+
+    <h3 class="sec">Aufgabe 3: Wie entsteht g aus f?</h3>
+    <div class="q" data-t="Verschieben"><p class="qn">Frage 7</p><p>\(f(x)=x^2\), \(g(x)=3x^2-1\)</p><div class="opts">
+      <button class="opt" data-ok>mit dem Faktor 3 in y-Richtung gestreckt, 1 nach unten</button><button class="opt">3 nach oben, 1 nach unten</button><button class="opt">mit dem Faktor 3 gestreckt, 1 nach links</button><button class="opt">1 nach rechts</button></div>
+      <p class="why" hidden>Faktor vor x² → Streckung <b>in y-Richtung</b> (schreib das dazu!). −1 hinten → nach unten.</p></div>
+    <div class="q" data-t="Verschieben"><p class="qn">Frage 8</p><p>\(f(x)=\sqrt x\), \(g(x)=-\sqrt{x+4}\)</p><div class="opts">
+      <button class="opt" data-ok>an der x-Achse gespiegelt, 4 nach links</button><button class="opt">an der x-Achse gespiegelt, 4 nach rechts</button><button class="opt">4 nach unten</button><button class="opt">an der y-Achse gespiegelt</button></div>
+      <p class="why" hidden>Minus vor der Wurzel spiegelt an der x-Achse. \(x+4\) in der Wurzel → 4 nach <b>links</b>.</p></div>
+
+    <h3 class="sec">Aufgabe 4: Klammerform \(g(x)=(x+1)^2\cdot(x-3)\)</h3>
+    <div class="q" data-t="Klammerform"><p class="qn">Frage 9</p><p>Welchen Grad hat g?</p><div class="opts">
+      <button class="opt">2</button><button class="opt" data-ok>3</button><button class="opt">1</button><button class="opt">4</button></div>
+      <p class="why" hidden>Hochzahlen der Klammern addieren: 2 + 1 = 3.</p></div>
+    <div class="q" data-t="Klammerform"><p class="qn">Frage 10</p><p>Was macht der Graph bei x = −1?</p><div class="opts">
+      <button class="opt" data-ok>berührt die x-Achse</button><button class="opt">schneidet die x-Achse</button><button class="opt">Sattelstelle</button><button class="opt">keine Nullstelle</button></div>
+      <p class="why" hidden>\((x+1)^2\): doppelte Nullstelle bei −1 → berühren.</p></div>
+    <div class="q" data-t="Klammerform"><p class="qn">Frage 11</p><p>Was ist \(g(0)\)?</p><div class="opts">
+      <button class="opt" data-ok>−3</button><button class="opt">3</button><button class="opt">−1</button><button class="opt">9</button></div>
+      <p class="why" hidden>\((0+1)^2\cdot(0-3)=1\cdot(-3)=-3\). Der Graph schneidet die y-Achse in (0|−3).</p></div>
+    <div class="q" data-t="Klammerform"><p class="qn">Frage 12</p><p>Welcher Graph gehört zu \(f(x)=(x+1)^2\cdot(x-2)\)?</p><div class="opts g2">
+      <button class="opt"><span class="ol">A</span><div data-plot="z2"></div></button>
+      <button class="opt" data-ok><span class="ol">B</span><div data-plot="z1"></div></button>
+      <button class="opt"><span class="ol">C</span><div data-plot="z3"></div></button>
+      <button class="opt"><span class="ol">D</span><div data-plot="z4"></div></button></div>
+      <p class="why" hidden>Berührt bei −1, schneidet bei 2, Grad 3 mit plus → links unten nach rechts oben, \(f(0)=-2\). Das ist B.</p></div>
+
+    <h3 class="sec">Aufgabe 5: Globalverlauf und Symmetrie</h3>
+    <div class="q" data-t="Globalverlauf"><p class="qn">Frage 13</p><p>Globalverlauf von \(x^4-2x^5+3\)?</p><div class="opts">
+      <button class="opt">links unten → rechts oben</button><button class="opt" data-ok>links oben → rechts unten</button><button class="opt">beide Enden oben</button><button class="opt">beide Enden unten</button></div>
+      <p class="why" hidden>Höchste Potenz \(-2x^5\) (steht nicht vorne!): ungerade, Minus → links oben, rechts unten.</p></div>
+    <div class="q" data-t="Globalverlauf"><p class="qn">Frage 14</p><p>Welcher Satz beschreibt „beide Enden unten“ richtig?</p><div class="opts">
+      <button class="opt" data-ok>Für x → ±∞ gilt f(x) → −∞.</button><button class="opt">Für f(x) → −∞ gilt x → ±∞.</button><button class="opt">Für x → −∞ gilt f(x) → +∞.</button><button class="opt">Für x → 0 gilt f(x) → −∞.</button></div>
+      <p class="why" hidden>Erst x, dann f(x): „Für x gegen ± unendlich geht f(x) gegen minus unendlich.“</p></div>
+    <div class="q" data-t="Symmetrie"><p class="qn">Frage 15</p><p>Symmetrie von \(4x^4-x^2+7\)?</p><div class="opts">
+      <button class="opt" data-ok>achsensymmetrisch zur y-Achse</button><button class="opt">punktsymmetrisch zum Ursprung</button><button class="opt">keine</button></div>
+      <p class="why" hidden>Hochzahlen 4, 2, 0 → alle gerade. Die +7 verschiebt nur nach oben, die Spiegelung bleibt.</p></div>
+    <div class="q" data-t="Symmetrie"><p class="qn">Frage 16</p><p>Symmetrie von \(x^3-2x+1\)?</p><div class="opts">
+      <button class="opt">punktsymmetrisch zum Ursprung</button><button class="opt" data-ok>keine</button><button class="opt">achsensymmetrisch zur y-Achse</button></div>
+      <p class="why" hidden>Die 1 ist \(x^0\), also gerade. Mit 3 und 1 gemischt → keine. Zahl ohne x → nie punktsymmetrisch zum Ursprung.</p></div>
+    <div class="q" data-t="Symmetrie"><p class="qn">Frage 17</p><p>\(f(x)=\frac x{x^2+1}\). Es kommt \(f(-x)=\frac{-x}{x^2+1}\) raus. Was folgt?</p><div class="opts">
+      <button class="opt" data-ok>punktsymmetrisch zum Ursprung</button><button class="opt">achsensymmetrisch zur y-Achse</button><button class="opt">keine Symmetrie</button></div>
+      <p class="why" hidden>Dasselbe mit Minus davor: \(f(-x)=-f(x)\) → Ursprung.</p></div>
+
+    <h3 class="sec">Aufgabe 6: Grundgraphen und 1/x²</h3>
+    <div class="q" data-t="Grundgraphen"><p class="qn">Frage 18</p><p>Welcher Graph ist \(y=\frac1{x^2}\)?</p><div class="opts g2">
+      <button class="opt"><span class="ol">A</span><div data-plot="q18b"></div></button>
+      <button class="opt"><span class="ol">B</span><div data-plot="q18c"></div></button>
+      <button class="opt" data-ok><span class="ol">C</span><div data-plot="q18a"></div></button>
+      <button class="opt"><span class="ol">D</span><div data-plot="q18d"></div></button></div>
+      <p class="why" hidden>Hochzahl 2 gerade → beide Äste oben, und er berührt die Achsen nie (Asymptoten). Das ist C. A ist 1/x (gegenüber).</p></div>
+    <div class="q" data-t="Grundgraphen"><p class="qn">Frage 19</p><p>Asymptoten von \(g(x)=\frac1{(x-2)^2}+1\)?</p><div class="opts">
+      <button class="opt" data-ok>x = 2 und y = 1</button><button class="opt">x = −2 und y = 1</button><button class="opt">x = 2 und y = −1</button><button class="opt">x = 1 und y = 2</button></div>
+      <p class="why" hidden>\(x-2\) unten → 2 nach rechts → senkrecht x = 2. +1 hinten → waagerecht y = 1.</p></div>
+
+    <h3 class="sec">Funktionsbegriff: D, W, Untersuchen</h3>
+    <div class="q" data-t="D und W"><p class="qn">Frage 20</p><p>Definitionsmenge von \(\sqrt{x-3}\)?</p><div class="opts">
+      <button class="opt" data-ok>[3; ∞)</button><button class="opt">(3; ∞)</button><button class="opt">ℝ</button><button class="opt">[0; ∞)</button></div>
+      <p class="why" hidden>\(x-3\geq0\Rightarrow x\geq3\), die 3 ist erlaubt → eckige Klammer.</p></div>
+    <div class="q" data-t="D und W"><p class="qn">Frage 21</p><p>Wertemenge von \(-(x-1)^2+4\)?</p><div class="opts">
+      <button class="opt">[4; ∞)</button><button class="opt" data-ok>(−∞; 4]</button><button class="opt">ℝ</button><button class="opt">[1; 4]</button></div>
+      <p class="why" hidden>Minus → nach unten offen, Scheitel (1|4) ist der höchste Punkt.</p></div>
+    <div class="q" data-t="Untersuchen"><p class="qn">Frage 22</p><p>Untersuche, ob f(2) größer als 10 ist, für \(f(x)=x^3+1\).</p><div class="opts">
+      <button class="opt" data-ok>Nein, f(2) = 9</button><button class="opt">Ja, f(2) = 11</button><button class="opt">Ja, f(2) = 10</button><button class="opt">Nein, f(2) = 7</button></div>
+      <p class="why" hidden>\(2^3+1=9\), und 9 &lt; 10.</p></div>
+    <div class="q" data-t="Untersuchen"><p class="qn">Frage 23</p><p>„Für alle x gilt \(x^2-4\geq0\).“ Wie zeigst du, dass das falsch ist?</p><div class="opts">
+      <button class="opt" data-ok>Gegenbeispiel: f(0) = −4</button><button class="opt">Beispiel: f(3) = 5</button><button class="opt">Das geht nicht, es ist wahr</button><button class="opt">Hochzahlen anschauen</button></div>
+      <p class="why" hidden>„Für alle“ wird mit einem einzigen Gegenbeispiel widerlegt.</p></div>
+    <div class="q" data-t="Näherungsweise"><p class="qn">Frage 24</p><p>Bestimme näherungsweise die Stelle mit f(x) = 5 für \(f(x)=x^3\).</p><div class="opts">
+      <button class="opt" data-ok>x ≈ 1,71</button><button class="opt">x ≈ ±1,71</button><button class="opt">x = 125</button><button class="opt">x ≈ 2,24</button></div>
+      <p class="why" hidden>\(x^3=5\Rightarrow x=\sqrt[3]5\approx1{,}71\). Hoch 3 → nur eine Lösung. 2,24 wäre √5.</p></div>
+
+    <h3 class="sec">Aufgabe 7: Stein \(h(t)=80-5t^2\)</h3>
+    <div class="q" data-t="Stein"><p class="qn">Frage 25</p><p>Wann ist der Stein in 35 m Höhe?</p><div class="opts">
+      <button class="opt" data-ok>t = 3 s</button><button class="opt">t = ±3 s</button><button class="opt">t = 9 s</button><button class="opt">t = 45 s</button></div>
+      <p class="why" hidden>\(80-5t^2=35\Rightarrow5t^2=45\Rightarrow t^2=9\Rightarrow t=3\). −3 entfällt: Zeit ist nie negativ.</p></div>
+    <div class="q" data-t="Änderungsrate"><p class="qn">Frage 26</p><p>Welche Rechnung gibt die Durchschnittsgeschwindigkeit in [1; 3]?</p><div class="opts">
+      <button class="opt" data-ok>\(\frac{h(3)-h(1)}{3-1}\)</button><button class="opt">\(\frac{h(3)}3\)</button><button class="opt">\(\frac{h(3)+h(1)}2\)</button><button class="opt">\(\frac{3-1}{h(3)-h(1)}\)</button></div>
+      <p class="why" hidden>Differenzenquotient: Ende minus Anfang oben, Ende minus Anfang unten.</p></div>
+    <div class="q" data-t="Momentan"><p class="qn">Frage 27</p><p>Wie bestimmst du die momentane Geschwindigkeit bei t = 1?</p><div class="opts">
+      <button class="opt" data-ok>Differenzenquotient für [1; 1,1], [1; 1,01], [1; 1,001], Zielwert erkennen</button><button class="opt">h(1) durch 1 teilen</button><button class="opt">h(1) ausrechnen</button><button class="opt">Durchschnitt in [0; 2]</button></div>
+      <p class="why" hidden>Immer kleinere Intervalle ab der Stelle. h(1)/1 war dein Fehler in Probe-KA 1.</p></div>
+    <div class="q" data-t="Momentan"><p class="qn">Frage 28</p><p>Die Werte sind −10,5; −10,05; −10,005. Antwort?</p><div class="opts">
+      <button class="opt" data-ok>10 m/s (nach unten)</button><button class="opt">−10,005 m/s</button><button class="opt">10,5 m/s</button><button class="opt">75 m</button></div>
+      <p class="why" hidden>Die Werte nähern sich −10. Minus heißt: Der Stein fällt.</p></div>
+    <div class="q" data-t="Änderungsrate"><p class="qn">Frage 29</p><p>Tabelle: nach 2 h 14 °C, nach 4 h 20 °C. Mittlere Änderungsrate in [2; 4]?</p><div class="opts">
+      <button class="opt" data-ok>3 °C pro Stunde</button><button class="opt">6 °C pro Stunde</button><button class="opt">5 °C pro Stunde</button><button class="opt">17 °C</button></div>
+      <p class="why" hidden>\(\frac{20-14}{4-2}=\frac62=3\).</p></div>
+    <div class="q" data-t="Tangente"><p class="qn">Frage 30</p><p>Steigungsdreieck an der Tangente: 2 nach rechts, 4 nach oben. Steigung?</p><div class="opts">
+      <button class="opt" data-ok>2</button><button class="opt">0,5</button><button class="opt">4</button><button class="opt">6</button></div>
+      <p class="why" hidden>Hoch durch rechts: \(\frac42=2\).</p></div>
+
+    <div class="score" id="score"><span id="sc">0 von 30 beantwortet</span><button class="btn" id="reset" type="button">Nochmal</button></div>
+  </section>
+
+  <footer class="foot"><a href="../index.html">← Alle Fächer</a><a href="ka1-merkzettel-klausur.html">Merkzettel zur Klausur</a><a href="ka1-formelsammlung.html">Formelsammlung</a></footer>
+</main>
+<script>
+const S=x=>x*x;
+window.G={
+  gx2:{x:[-2.5,2.5],y:[-1,4],curves:[{f:S}]},
+  gx3:{x:[-2.5,2.5],y:[-3,3],curves:[{f:x=>x**3}]},
+  ginv2:{x:[-3,3],y:[-1,4],curves:[{f:x=>1/(x*x)}]},
+  ginv:{x:[-3,3],y:[-3,3],curves:[{f:x=>1/x}]},
+  tan:{x:[-1,4],y:[-1,5],curves:[{f:x=>.5*x*x}],lines:[{x:2,y:2,m:2,cls:'s-green'},{x1:2,y1:2,x2:3,y2:2,cls:'s-ink',dash:true},{x1:3,y1:2,x2:3,y2:4,cls:'s-ink',dash:true}],pts:[{x:2,y:2,t:'P',dx:-12,dy:-6}],texts:[{x:2.5,y:1.6,t:'1',anchor:'middle'},{x:3.12,y:2.9,t:'2'}]},
+  z1:{x:[-2.5,3],y:[-5,5],curves:[{f:x=>(x+1)**2*(x-2)}]},
+  z2:{x:[-2.5,3],y:[-5,5],curves:[{f:x=>-((x+1)**2)*(x-2)}]},
+  z3:{x:[-2.5,3],y:[-5,5],curves:[{f:x=>(x+1)*(x-2)**2}]},
+  z4:{x:[-2.5,3],y:[-5,5],curves:[{f:x=>(x-1)**2*(x+2)}]},
+  q18a:{x:[-3,3],y:[-3,3],curves:[{f:x=>1/(x*x)}]},
+  q18b:{x:[-3,3],y:[-3,3],curves:[{f:x=>1/x}]},
+  q18c:{x:[-3,3],y:[-3,3],curves:[{f:S}]},
+  q18d:{x:[-3,3],y:[-3,3],curves:[{f:x=>x**3}]}
+};
+(()=>{
+  const qs=[...document.querySelectorAll('.q')],sc=document.getElementById('sc');let done=0,right=0;const wrong=new Set();
+  function upd(){sc.textContent=done<qs.length?`${right} von ${done} richtig · noch ${qs.length-done}`:`Fertig: ${right} von ${qs.length} richtig`+(wrong.size?` · nochmal anschauen: ${[...wrong].join(', ')}`:' · alles sitzt!');}
+  for(const q of qs){const why=q.querySelector('.why');
+    for(const b of q.querySelectorAll('.opt')){b.type='button';b.addEventListener('click',()=>{if(q.dataset.done)return;q.dataset.done='1';done++;
+      const ok=b.hasAttribute('data-ok');if(ok)right++;else wrong.add(q.dataset.t);
+      for(const x of q.querySelectorAll('.opt')){x.disabled=true;if(x.hasAttribute('data-ok'))x.classList.add('right');}
+      if(!ok)b.classList.add('wrong');why.hidden=false;upd();});}}
+  document.getElementById('reset').addEventListener('click',()=>{done=0;right=0;wrong.clear();for(const q of qs){delete q.dataset.done;q.querySelector('.why').hidden=true;for(const x of q.querySelectorAll('.opt')){x.disabled=false;x.classList.remove('right','wrong');}}upd();document.getElementById('probe').scrollIntoView();});
+  upd();
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="plot.js"></script>
+</body>
+</html>
