@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GK KA 1 · Überblick</title>
+<!--
+  Radiale Mindmap für /lernen (Überblick).
+  Layout (Radial + semantische Gruppen), Pill-Größen, randverankerte Kurven und deckende Pills
+  übernommen aus mindmap-skill von 0x-man (MIT, https://github.com/0x-man/mindmap-skill),
+  ohne React, ohne externe Abhängigkeiten. Lizenzhinweis: siehe LIZENZEN.md im Skill.
+  NUR den Block DATEN unten ändern.
+-->
+<style>
+:root{
+  --papier:#f6f3ea; --linie:#e4dfd1; --tinte:#1c1b19; --grau:#6d685d;
+  --mark:#fff27a;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--papier);color:var(--tinte);
+  font-family:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",system-ui,sans-serif;overflow:hidden}
+body{background-image:linear-gradient(var(--linie) 1px,transparent 1px),linear-gradient(90deg,var(--linie) 1px,transparent 1px);
+  background-size:28px 28px}
+header{position:fixed;left:22px;top:16px;z-index:3;pointer-events:none}
+header .fach{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--grau)}
+header h1{margin:2px 0 0;font:700 26px/1.1 Georgia,"Iowan Old Style",serif}
+header .datum{font-size:14px;color:var(--grau);margin-top:4px}
+.werkzeug{position:fixed;right:16px;top:16px;z-index:3;display:flex;gap:6px}
+.werkzeug button{height:34px;min-width:34px;padding:0 10px;border:1.5px solid var(--tinte);background:var(--papier);
+  color:var(--tinte);font:600 15px system-ui,sans-serif;border-radius:6px;cursor:pointer}
+.werkzeug button:hover{background:var(--tinte);color:var(--papier)}
+svg{width:100vw;height:100vh;display:block;cursor:grab;touch-action:none}
+svg.zieht{cursor:grabbing}
+.knoten{cursor:pointer}
+.knoten text{pointer-events:none;font-family:inherit}
+#info{position:fixed;left:22px;bottom:20px;z-index:3;max-width:min(420px,calc(100vw - 44px));
+  background:#fff;border:1.5px solid var(--tinte);border-radius:8px;padding:14px 16px 12px;
+  box-shadow:4px 4px 0 var(--tinte);display:none}
+#info.an{display:block}
+#info h2{margin:0 0 6px;font:700 19px/1.2 Georgia,serif}
+#info .zeile{margin:5px 0;font-size:15px;line-height:1.35}
+#info .lbl{display:inline-block;min-width:74px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--grau)}
+#info mark{background:var(--mark);padding:0 .15em;border-radius:3px}
+#info .zu{position:absolute;right:8px;top:6px;border:0;background:none;font-size:20px;cursor:pointer;color:var(--grau)}
+.hinweis{position:fixed;right:18px;bottom:16px;font-size:13px;color:var(--grau);z-index:2}
+@media print{.werkzeug,.hinweis,#info{display:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="fach" id="fach"></div>
+  <h1 id="titel"></h1>
+  <div class="datum" id="datum"></div>
+</header>
+<div class="werkzeug">
+  <button id="plus" title="Vergrößern">+</button>
+  <button id="minus" title="Verkleinern">−</button>
+  <button id="fit" title="Alles zeigen">Alles</button>
+</div>
+<svg id="karte" xmlns="http://www.w3.org/2000/svg"><g id="welt"></g></svg>
+<div id="info" role="dialog" aria-live="polite"><button class="zu" aria-label="Schließen">×</button><div id="infotext"></div></div>
+<div class="hinweis">Ast antippen: Details · Ziehen: verschieben · Mausrad: Zoom</div>
+
+<script>
+/* ===== DATEN (nur hier ändern) =====
+   mitte: 2–5 Wörter. aeste: 4–7 Themen der Arbeit (5–6 ideal), je 2–5 Unterpunkte, nur Stichworte.
+   Pro Ast/Unterpunkt optional: formel, merksatz, falle, info (erscheinen beim Antippen).
+   gruppe: verwandte Themen gleiche Zahl, liegen dann nebeneinander. */
+const DATEN = {
+  fach: "Gemeinschaftskunde",
+  titel: "Klassenarbeit 1",
+  datum: "KA Di 15.12.2026",
+  mitte: "GK KA 1",
+  aeste: [
+    { label: "1 Grundrechte", gruppe: 0, merksatz: "Art. 1-19 stehen ganz vorn im GG, Lehre aus der NS-Zeit",
+      kinder: [ { label: "Arten", info: "Freiheit (Art. 2, 4, 5, 8, 13), Gleichheit (Art. 3), Anspruch (Art. 12 Studienplatz)" },
+                { label: "Menschen/Bürger", info: "Menschenrecht: Jeder ... Bürgerrecht: nur Deutsche (Art. 8, 9, 11, 12)" },
+                { label: "4 Garantien", info: "Bindung, Ewigkeit (Art. 79,3: Art. 1 + 20), Wesensgehalt (Art. 19,2), Rechtsweg (Art. 19,4)" } ] },
+    { label: "2 Konflikt", gruppe: 0, falle: "Briefgeheimnis = Art. 10, Familie = Art. 6 (im Heft vertauscht). Würde (Art. 1) ist absolut, Folter immer verboten.",
+      kinder: [ { label: "Verhältnismäßig", info: "Kein Grundrecht gilt grenzenlos, deshalb abwägen. Stufen: legitimes Ziel, geeignet, erforderlich (milderes Mittel?), angemessen" },
+                { label: "Folter", info: "Fall Daschner: schon die Drohung war rechtswidrig" },
+                { label: "Heimat-Verbot", info: "Art. 21,2: nur das BVerfG. 2017 kein Verbot (zu schwach), 2024 kein Staatsgeld mehr für 6 Jahre" } ] },
+    { label: "3 Minderheit", gruppe: 1, falle: "Beurteilen: nachhaltig (Bildung wirkt lange), aber nicht sofort wirksam gegen Hass im Alltag",
+      kinder: [ { label: "Sinti und Roma", info: "anerkannte nationale Minderheit, in der NS-Zeit verfolgt" },
+                { label: "Antiziganismus", info: "Vorurteile und Ausgrenzung gegen Sinti und Roma" },
+                { label: "Staatsvertrag BW", info: "2013 (2018): 811.000 Euro, Rat, Bildungsplan, Sprache Romanes, Gedenken, Forschung Heidelberg" } ] },
+    { label: "4 EU-Organe", gruppe: 2, falle: "Europäischer Rat (Chefs, keine Gesetze) ist nicht der Rat der EU (Minister, beschließt Gesetze). Der Europarat ist kein EU-Organ.",
+      kinder: [ { label: "Europäischer Rat", info: "Regierungschefs, gibt die Richtung vor" },
+                { label: "Kommission", info: "schlägt Gesetze vor (nur sie!)" },
+                { label: "Parlament", info: "720 MdEP, gewählt" },
+                { label: "Rat der EU", info: "Fachminister, beschließt zusammen mit dem Parlament" },
+                { label: "EuGH", info: "kontrolliert das Recht" } ] },
+    { label: "5 Gesetzgebung", gruppe: 3,
+      kinder: [ { label: "Lesungen", info: "Kommission, 1. Lesung Parlament, 1. Lesung Rat, 2. Lesung, Vermittlungsausschuss (halb Parlament, halb Rat, sucht Kompromiss, keine Einigung = Ende), 3. Lesung nur Ja oder Nein, Amtsblatt" },
+                { label: "Verordnung/Richtl.", info: "Verordnung gilt sofort überall, Richtlinie gibt das Ziel vor, Länder setzen um" },
+                { label: "Tethered caps", info: "Dafür: Umwelt, gleiche Regeln. Dagegen: Kosten, unpraktisch, unklare Wirkung" } ] },
+    { label: "6 Kopenhagen", gruppe: 4, falle: "Erst analysieren (jedes Kriterium: erfüllt, teilweise, nicht), dann bewerten.",
+      kinder: [ { label: "Politisch", info: "Demokratie, Rechtsstaat, Minderheiten. Ukraine: Korruption, wegen Kriegsrecht keine Wahlen (rot)" },
+                { label: "Wirtschaft", info: "Marktwirtschaft, Wettbewerb. Ukraine: durch den Krieg geschwächt (rot)" },
+                { label: "Rechtlich", info: "ganzes EU-Recht übernehmen. Ukraine: gelb" },
+                { label: "Ukraine", info: "Antrag 2022, Kandidat 2022, Verhandlungen seit 2024. Pro: Sicherheit, Signal an Russland, Reformen, Markt. Contra: Kriterien nicht erfüllt, Krieg, Kosten, Agrargeld" } ] },
+    { label: "7 Bewerten", gruppe: 5, formel: "Kriterium, Bezug auf den Fall, Ergebnis (... daher erfüllt)",
+      kinder: [ { label: "5 Kriterien", info: "Gerechtigkeit, Nachhaltigkeit, Effizienz, Sicherheit, Legitimität" },
+                { label: "Beurteilen", info: "Sachurteil, objektiv" },
+                { label: "Bewerten", info: "Werturteil, subjektiv (ich), Werte offenlegen" },
+                { label: "Operatoren", info: "nennen = aufzählen, beschreiben = wiedergeben, erklären = warum, analysieren = systematisch untersuchen" } ] }
+  ]
+};
+/* ===== Ende DATEN ===== */
+
+/* Kräftige Astfarben (deckend). Dunkle Pill + weiße Schrift für Äste, helle Mischung für Unterpunkte. */
+const FARBEN = ["#D64045","#1D3557","#E9A23B","#2D6A4F","#7B2D8E","#E07A5F","#457B9D"];
+const NS = "http://www.w3.org/2000/svg";
+const welt = document.getElementById("welt"), svg = document.getElementById("karte");
+
+function mische(hex, w){ // hex mit Weiß mischen, Ergebnis deckend (keine Transparenz, damit Linien nicht durchscheinen)
+  const n = parseInt(hex.slice(1),16), r=n>>16, g=(n>>8)&255, b=n&255;
+  const m = c => Math.round(c + (255-c)*w).toString(16).padStart(2,"0");
+  return "#"+m(r)+m(g)+m(b);
+}
+function pill(label, tiefe){ // aus mindmap-skill (getPill)
+  const fs = tiefe===0?19:tiefe===1?15:13, pad = tiefe===0?30:tiefe===1?18:14;
+  return { w: Math.max(label.length*fs*(tiefe<2?0.64:0.58) + pad*2, 80), h: tiefe===0?54:tiefe===1?40:32, fs };
+}
+function randpunkt(cx,cy,hw,hh,tx,ty){ // aus mindmap-skill (edgePoint): Linie endet am Pill-Rand
+  const dx=tx-cx, dy=ty-cy, d=Math.hypot(dx,dy);
+  if(d<0.01) return {x:cx+hw,y:cy};
+  const nx=dx/d, ny=dy/d, t=1/Math.sqrt((nx*nx)/(hw*hw)+(ny*ny)/(hh*hh));
+  return {x:cx+nx*t, y:cy+ny*t};
+}
+function kurve(a,b){ // aus mindmap-skill (buildCurve)
+  const pa=pill(a.label,a.tiefe), pb=pill(b.label,b.tiefe);
+  const s=randpunkt(a.x,a.y,pa.w/2,pa.h/2,b.x,b.y), e=randpunkt(b.x,b.y,pb.w/2,pb.h/2,a.x,a.y);
+  const qx=(s.x+e.x)/2+(s.y-e.y)*0.18, qy=(s.y+e.y)/2+(e.x-s.x)*0.18;
+  return `M ${s.x} ${s.y} Q ${qx} ${qy} ${e.x} ${e.y}`;
+}
+function layout(d){ // Radial mit semantischen Gruppen, nach mindmap-skill (buildLayout)
+  const knoten=[], kanten=[], cx=0, cy=0;
+  const wurzel={id:"w",label:d.mitte,x:cx,y:cy,tiefe:0,farbe:"#1c1b19"};
+  knoten.push(wurzel);
+  const aeste=d.aeste.map((a,i)=>({...a,oi:i})).sort((a,b)=>(a.gruppe||0)-(b.gruppe||0));
+  const starts=new Set(); let letzte=null;
+  aeste.forEach((a,i)=>{ if(a.gruppe!==letzte){starts.add(i); letzte=a.gruppe;} });
+  const gap=0.14, gesamtGap=Math.max(0,starts.size-1)*gap, schritt=(2*Math.PI-gesamtGap)/aeste.length;
+  const R1 = 230 + Math.max(0,aeste.length-5)*25, R2 = 165;
+  let winkel=-Math.PI/2;
+  aeste.forEach((a,i)=>{
+    if(i>0 && starts.has(i)) winkel+=gap;
+    const farbe=FARBEN[a.oi%FARBEN.length];
+    const ast={id:"a"+a.oi,label:a.label,x:cx+Math.cos(winkel)*R1*1.25,y:cy+Math.sin(winkel)*R1,tiefe:1,farbe,daten:a,kinder:[]};
+    knoten.push(ast); kanten.push({von:wurzel,zu:ast,farbe,tiefe:1});
+    const k=a.kinder||[], n=k.length, spread=Math.PI*(n>4?0.7:0.55), sa=winkel-spread/2;
+    k.forEach((c,j)=>{
+      const ca = n===1?winkel:sa+(j/(n-1))*spread;
+      const kn={id:"k"+a.oi+"-"+j,label:c.label,x:ast.x+Math.cos(ca)*R2*1.2,y:ast.y+Math.sin(ca)*R2*0.85,tiefe:2,farbe,daten:c,ast};
+      knoten.push(kn); ast.kinder.push(kn); kanten.push({von:ast,zu:kn,farbe,tiefe:2});
+    });
+    winkel+=schritt;
+  });
+  return {knoten,kanten};
+}
+
+const {knoten,kanten}=layout(DATEN);
+const zu=new Set(); // eingeklappte Äste
+function el(tag,attrs,eltern){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);eltern.appendChild(e);return e;}
+
+function zeichne(){
+  welt.textContent="";
+  const sichtbar=n=>!(n.tiefe===2 && zu.has(n.ast.id));
+  const gK=el("g",{},welt), gN=el("g",{},welt);
+  kanten.filter(k=>sichtbar(k.zu)).forEach(k=>{
+    el("path",{d:kurve(k.von,k.zu),fill:"none",stroke:k.farbe,"stroke-width":k.tiefe===1?4:2.2,"stroke-linecap":"round",opacity:1},gK);
+  });
+  knoten.filter(sichtbar).forEach(n=>{
+    const p=pill(n.label,n.tiefe);
+    const g=el("g",{class:"knoten",transform:`translate(${n.x},${n.y})`,tabindex:0},gN);
+    const fill = n.tiefe===0?"#1c1b19": n.tiefe===1? n.farbe : mische(n.farbe,0.82);
+    const ink  = n.tiefe===2?"#1c1b19":"#ffffff";
+    if(n.tiefe===0) el("rect",{x:-p.w/2+5,y:-p.h/2+5,width:p.w,height:p.h,rx:10,fill:"#e9a23b"},g);
+    el("rect",{x:-p.w/2,y:-p.h/2,width:p.w,height:p.h,rx:n.tiefe===0?10:p.h/2,fill,"fill-opacity":1,
+      stroke:n.tiefe===2?n.farbe:"none","stroke-width":1.5},g);
+    const t=el("text",{"text-anchor":"middle",dy:"0.35em","font-size":p.fs,"font-weight":n.tiefe<2?700:500,fill:ink},g);
+    t.textContent=n.label;
+    if(n.tiefe===1 && n.kinder.length && zu.has(n.id)){
+      const b=el("text",{x:p.w/2-12,dy:"0.35em","font-size":13,fill:"#fff","font-weight":700},g); b.textContent="+";
+    }
+    g.addEventListener("click",ev=>{ev.stopPropagation(); zeige(n); if(n.tiefe===1 && ev.detail===2){ zu.has(n.id)?zu.delete(n.id):zu.add(n.id); zeichne(); }});
+    g.addEventListener("keydown",ev=>{ if(ev.key==="Enter") zeige(n); });
+  });
+}
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function zeige(n){
+  const d=n.daten||{}, info=document.getElementById("info");
+  const zeilen=[["Formel",d.formel],["Merksatz",d.merksatz],["Falle",d.falle],["Info",d.info]].filter(z=>z[1]);
+  if(n.tiefe===1 && n.kinder.length) zeilen.push(["Teile",n.kinder.map(k=>k.label).join(" · ")]);
+  if(!zeilen.length){info.classList.remove("an");return;}
+  document.getElementById("infotext").innerHTML=`<h2>${esc(n.label)}</h2>`+zeilen.map(([l,v])=>
+    `<div class="zeile"><span class="lbl">${l}</span> ${l==="Falle"?"<mark>"+esc(v)+"</mark>":esc(v)}</div>`).join("");
+  info.style.borderColor=n.farbe; info.style.boxShadow=`4px 4px 0 ${n.farbe}`; info.classList.add("an");
+}
+document.querySelector("#info .zu").onclick=()=>document.getElementById("info").classList.remove("an");
+
+/* Verschieben + Zoom */
+let vx=0,vy=0,s=1;
+function setze(){welt.setAttribute("transform",`translate(${vx},${vy}) scale(${s})`);}
+function einpassen(){
+  const b=welt.getBBox(), W=innerWidth, H=innerHeight-90;
+  s=Math.min(W/(b.width+80),H/(b.height+80),1.6); vx=W/2-(b.x+b.width/2)*s; vy=90+H/2-(b.y+b.height/2)*s; setze();
+}
+function zoom(f,cx=innerWidth/2,cy=innerHeight/2){const ns=Math.max(.25,Math.min(4,s*f));vx=cx-(cx-vx)*ns/s;vy=cy-(cy-vy)*ns/s;s=ns;setze();}
+svg.addEventListener("wheel",e=>{e.preventDefault();zoom(e.deltaY<0?1.12:1/1.12,e.clientX,e.clientY);},{passive:false});
+let zieh=null;
+svg.addEventListener("pointerdown",e=>{if(e.target.closest(".knoten"))return;zieh={x:e.clientX-vx,y:e.clientY-vy};svg.classList.add("zieht");svg.setPointerCapture(e.pointerId);});
+svg.addEventListener("pointermove",e=>{if(zieh){vx=e.clientX-zieh.x;vy=e.clientY-zieh.y;setze();}});
+svg.addEventListener("pointerup",()=>{zieh=null;svg.classList.remove("zieht");});
+svg.addEventListener("click",()=>document.getElementById("info").classList.remove("an"));
+document.getElementById("plus").onclick=()=>zoom(1.2);
+document.getElementById("minus").onclick=()=>zoom(1/1.2);
+document.getElementById("fit").onclick=einpassen;
+addEventListener("resize",einpassen);
+
+document.getElementById("fach").textContent=DATEN.fach;
+document.getElementById("titel").textContent=DATEN.titel;
+document.getElementById("datum").textContent=DATEN.datum||"";
+document.title=DATEN.titel+" · Überblick";
+zeichne(); einpassen();
+</script>
+</body>
+</html>
