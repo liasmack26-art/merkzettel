@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chemie Lernkarten · Alkane</title>
+<meta name="claude:search" content="Zwölf Bild-Lernkarten zu Alkanen und Halogenalkanen im Handy-Hochformat für die Chemie-Klassenarbeit Klasse 10: Grundbegriffe, homologe Reihe, Formelarten, Van-der-Waals-Kräfte, Siedetemperatur, Löslichkeit, Isomere, Nomenklatur, Bromierung, radikalische Substitution, Halogenalkane. Große Schaubilder, Textmarker, zum Durchwischen wie Stories. Ähnlich Karteikarten oder Flashcards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE quick revision the evening before a test: bullet words, no sentences
+   IDEA a stack of white index cards in portrait, the size of a phone screen, marked with highlighters
+   PICTURE the cards themselves, one per screen on a phone, side by side on a laptop, each with one small ink sketch
+   COLOUR white cards, black ink, highlighter yellow for key words, pink for traps, blue for links between cards; grey table under the cards
+   TYPE Atkinson Hyperlegible Next, 800 for card titles
+   LAYOUT horizontal snap scroller of fixed 390x780 cards scaled to fit; slim bar below with arrows and counter */
+:root{color-scheme:light dark;--page:light-dark(#e6e6ea,#1b1a1f);--bar:light-dark(#ffffff,#26242b);--barink:light-dark(#18171c,#f0eef4);--y:#fff27a;--p:#ffc0da;--b:#bfe6ff;--g:#c6f3cf;--s:1;--sw:100vw}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--page);font-family:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",system-ui,sans-serif;display:grid;grid-template-rows:minmax(0,1fr) auto;overflow:hidden}
+.track{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;padding-inline:calc(50% - var(--sw) / 2);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:none;width:var(--sw);display:grid;place-items:center;scroll-snap-align:center}
+.fit{position:relative;width:calc(390px * var(--s));height:calc(780px * var(--s))}
+.card{position:absolute;left:0;top:0;width:390px;height:780px;transform:scale(var(--s));transform-origin:0 0;background:#fff;color:#141414;border-radius:22px;padding:24px 24px 20px;box-shadow:0 1px 2px rgba(0,0,0,.14),0 6px 18px rgba(0,0,0,.08);font-size:18.5px;line-height:1.36;overflow:hidden}
+.no{position:absolute;top:24px;right:24px;font-size:14px;color:#777}
+h2{display:inline;margin:0;font-size:30px;line-height:1.1;font-weight:800;letter-spacing:-.02em;background:linear-gradient(transparent 58%,var(--tm) 58%,var(--tm) 92%,transparent 92%);padding:0 .1em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hd{margin:0 40px 10px 0}
+svg{display:block;width:342px;height:auto;margin:4px 0 8px;overflow:visible}
+svg text{font-family:inherit;font-size:14px;fill:#141414}
+.ink{stroke:#141414;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+path.ink{fill:none}
+ul{list-style:none;margin:0;padding:0}
+li{position:relative;padding-left:15px;margin-bottom:9px}
+li::before{content:"";position:absolute;left:2px;top:.62em;width:6px;height:6px;border-radius:50%;background:#141414}
+mark{color:inherit;background:linear-gradient(transparent 10%,var(--y) 10%,var(--y) 90%,transparent 90%);padding:0 .14em;border-radius:.35em .2em .4em .25em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+mark.p{--y:var(--p)}
+mark.b{--y:var(--b)}
+a.lk{color:inherit;text-decoration:none}
+b{font-weight:800}
+.sub{margin:12px 0 6px;font-size:19px;font-weight:800}
+.small{font-size:14px;color:#555;margin-top:10px;line-height:1.35}
+.pun{border-collapse:collapse;margin:2px 0 10px;font-size:16px;font-weight:700}
+.pun td,.pun th{border:2px solid #141414;width:46px;height:34px;text-align:center}
+.pun th{border:0;font-weight:800}
+.row{display:flex;align-items:center;gap:16px}
+.bar{display:flex;align-items:center;justify-content:center;gap:14px;padding:8px 16px calc(8px + env(safe-area-inset-bottom,0px));background:var(--bar);color:var(--barink)}
+.bar button{width:48px;height:44px;border-radius:22px;border:1.5px solid currentColor;background:none;color:inherit;font:inherit;font-size:20px;font-weight:800;cursor:pointer}
+.bar button:disabled{opacity:.3;cursor:default}
+.bar button:focus-visible{outline:3px solid #3d7bff;outline-offset:2px}
+.cnt{min-width:9em;text-align:center;font-size:15px;font-weight:700}
+.cnt span{display:block;font-weight:400;font-size:13px;opacity:.75}
+</style>
+</head>
+<body>
+<main class="track" id="track" aria-label="Lernkarten Chemie Alkane">
+
+<section class="slide" id="k1"><div class="fit"><article class="card" style="--tm:#dccbff">
+  <span class="no">1/12</span>
+  <div class="hd"><h2>Grundbegriffe</h2></div>
+  <svg viewBox="0 0 342 490" role="img" aria-label="Organische Chemie, Alkan am Beispiel Propan, Isomere als zwei Bauten aus vier Klötzen">
+    <text x="0" y="16" font-weight="800" style="font-size:16px">Organische Chemie</text>
+    <line x1="70.6" y1="91.9" x2="79" y2="95.3" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="53.9" y1="108.6" x2="57.3" y2="117" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="30.1" y1="108.6" x2="26.7" y2="117" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="13.4" y1="91.9" x2="5" y2="95.3" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="13.4" y1="68.1" x2="5" y2="64.7" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="30.1" y1="51.4" x2="26.7" y2="43" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="53.9" y1="51.4" x2="57.3" y2="43" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="70.6" y1="68.1" x2="79" y2="64.7" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="42" cy="80" r="25" fill="#fff" stroke="#141414" stroke-width="2.4"/>
+    <text x="42" y="81" text-anchor="middle" font-weight="800" dominant-baseline="central" style="font-size:30px">C</text>
+    <line x1="88" y1="80" x2="100" y2="80" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/><polygon points="106,80 99,83.8 99,76.2" fill="#141414"/>
+    <text x="112" y="66" style="font-size:14px">Chemie der</text>
+    <text x="112" y="84" font-weight="800" style="font-size:14px">Kohlenstoff-</text>
+    <text x="112" y="102" font-weight="800" style="font-size:14px">Verbindungen</text>
+    <rect x="220" y="28" width="122" height="122" rx="10" fill="none" stroke="#9a9a9a" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <rect x="230" y="36" width="104" height="38" rx="10" fill="#fff" stroke="#141414" stroke-width="1.6"/>
+    <polygon points="243,72 256,72 241,86" fill="#fff"/>
+    <path d="M244 73.5 L241 86 L255 73.5" fill="none" stroke="#141414" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="282" y="52" text-anchor="middle" style="font-size:11.5px">nur Lebewesen</text>
+    <text x="282" y="66" text-anchor="middle" style="font-size:11.5px">können das</text>
+    <line x1="238" y1="48" x2="326" y2="48" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="244" y1="62" x2="320" y2="62" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M237 110 V124 A7 7 0 0 0 251 124 V110 Z" fill="#e6e6e6"/>
+    <path d="M236 92 V124 A8 8 0 0 0 252 124 V92" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="232" y1="92" x2="256" y2="92" stroke="#141414" stroke-width="2" stroke-linecap="round"/>
+    <text x="262" y="106" font-weight="800" style="font-size:12px">Wöhler 1828:</text>
+    <text x="262" y="121" style="font-size:12px">Harnstoff</text>
+    <text x="262" y="136" style="font-size:12px">im Labor</text>
+    <line x1="0" y1="162" x2="342" y2="162" stroke="#cfcfcf" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 4"/>
+    <text x="0" y="186" font-weight="800" style="font-size:16px">Alkan</text>
+    <line x1="94" y1="250" x2="59" y2="250" stroke="#fff27a" stroke-width="11" stroke-linecap="round"/>
+    <line x1="106" y1="250" x2="141" y2="250" stroke="#fff27a" stroke-width="11" stroke-linecap="round"/>
+    <line x1="100" y1="244" x2="100" y2="221" stroke="#fff27a" stroke-width="11" stroke-linecap="round"/>
+    <line x1="100" y1="256" x2="100" y2="279" stroke="#fff27a" stroke-width="11" stroke-linecap="round"/>
+    <line x1="20" y1="250" x2="40" y2="250" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="160" y1="250" x2="180" y2="250" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="60" y1="250" x2="90" y2="250" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="110" y1="250" x2="140" y2="250" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="50" y1="240" x2="50" y2="220" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="50" y1="260" x2="50" y2="280" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="100" y1="240" x2="100" y2="220" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="100" y1="260" x2="100" y2="280" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="150" y1="240" x2="150" y2="220" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="150" y1="260" x2="150" y2="280" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="50" y="250" text-anchor="middle" font-weight="800" dominant-baseline="central" style="font-size:18px;fill:#141414">C</text>
+    <text x="50" y="212" text-anchor="middle" dominant-baseline="central" style="font-size:16px;fill:#7a7a7a">H</text>
+    <text x="50" y="288" text-anchor="middle" dominant-baseline="central" style="font-size:16px;fill:#7a7a7a">H</text>
+    <text x="100" y="250" text-anchor="middle" font-weight="800" dominant-baseline="central" style="font-size:18px;fill:#141414">C</text>
+    <text x="100" y="212" text-anchor="middle" dominant-baseline="central" style="font-size:16px;fill:#7a7a7a">H</text>
+    <text x="100" y="288" text-anchor="middle" dominant-baseline="central" style="font-size:16px;fill:#7a7a7a">H</text>
+    <text x="150" y="250" text-anchor="middle" font-weight="800" dominant-baseline="central" style="font-size:18px;fill:#141414">C</text>
+    <text x="150" y="212" text-anchor="middle" dominant-baseline="central" style="font-size:16px;fill:#7a7a7a">H</text>
+    <text x="150" y="288" text-anchor="middle" dominant-baseline="central" style="font-size:16px;fill:#7a7a7a">H</text>
+    <text x="12" y="250" text-anchor="middle" dominant-baseline="central" style="font-size:16px;fill:#7a7a7a">H</text>
+    <text x="188" y="250" text-anchor="middle" dominant-baseline="central" style="font-size:16px;fill:#7a7a7a">H</text>
+    <text x="100" y="318" text-anchor="middle" style="font-size:13px">Propan C<tspan dy="3.6" style="font-size:11px">3</tspan><tspan dy="-3.6">H</tspan><tspan dy="3.6" style="font-size:11px">8</tspan></text>
+    <path d="M206 207 l4 4.5 l9 -10" fill="none" stroke="#141414" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="224" y="216" font-weight="800" style="font-size:14px">nur C + <tspan style="fill:#7a7a7a">H</tspan></text>
+    <path d="M206 237 l4 4.5 l9 -10" fill="none" stroke="#141414" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="224" y="246" font-weight="800" style="font-size:14px">nur Einfach-</text>
+    <text x="224" y="262" font-weight="800" style="font-size:14px">bindungen</text>
+    <path d="M206 283 l4 4.5 l9 -10" fill="none" stroke="#141414" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="224" y="292" font-weight="800" style="font-size:14px">jedes C:</text>
+    <rect x="220" y="296" width="92" height="19" rx="4" fill="#fff27a"/>
+    <text x="224" y="310" font-weight="800" style="font-size:14px">4 Bindungen</text>
+    <line x1="0" y1="332" x2="342" y2="332" stroke="#cfcfcf" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 4"/>
+    <text x="0" y="358" font-weight="800" style="font-size:16px">Isomere</text>
+    <text x="88" y="386" text-anchor="middle" font-weight="800" style="font-size:16px">C<tspan dy="4.5" style="font-size:11px">4</tspan><tspan dy="-4.5">H</tspan><tspan dy="4.5" style="font-size:11px">10</tspan></text>
+    <text x="171" y="388" text-anchor="middle" font-weight="800" style="font-size:22px">=</text>
+    <text x="254" y="386" text-anchor="middle" font-weight="800" style="font-size:16px">C<tspan dy="4.5" style="font-size:11px">4</tspan><tspan dy="-4.5">H</tspan><tspan dy="4.5" style="font-size:11px">10</tspan></text>
+    <rect x="40" y="430" width="24" height="16" rx="2" fill="#141414" stroke="#fff" stroke-width="1.2"/><rect x="44" y="426" width="6" height="4" rx="1" fill="#141414"/><rect x="54" y="426" width="6" height="4" rx="1" fill="#141414"/>
+    <rect x="64" y="430" width="24" height="16" rx="2" fill="#141414" stroke="#fff" stroke-width="1.2"/><rect x="68" y="426" width="6" height="4" rx="1" fill="#141414"/><rect x="78" y="426" width="6" height="4" rx="1" fill="#141414"/>
+    <rect x="88" y="430" width="24" height="16" rx="2" fill="#141414" stroke="#fff" stroke-width="1.2"/><rect x="92" y="426" width="6" height="4" rx="1" fill="#141414"/><rect x="102" y="426" width="6" height="4" rx="1" fill="#141414"/>
+    <rect x="112" y="430" width="24" height="16" rx="2" fill="#141414" stroke="#fff" stroke-width="1.2"/><rect x="116" y="426" width="6" height="4" rx="1" fill="#141414"/><rect x="126" y="426" width="6" height="4" rx="1" fill="#141414"/>
+    <rect x="218" y="430" width="24" height="16" rx="2" fill="#141414" stroke="#fff" stroke-width="1.2"/><rect x="222" y="426" width="6" height="4" rx="1" fill="#141414"/><rect x="232" y="426" width="6" height="4" rx="1" fill="#141414"/>
+    <rect x="242" y="430" width="24" height="16" rx="2" fill="#141414" stroke="#fff" stroke-width="1.2"/>
+    <rect x="266" y="430" width="24" height="16" rx="2" fill="#141414" stroke="#fff" stroke-width="1.2"/><rect x="270" y="426" width="6" height="4" rx="1" fill="#141414"/><rect x="280" y="426" width="6" height="4" rx="1" fill="#141414"/>
+    <rect x="242" y="414" width="24" height="16" rx="2" fill="#141414" stroke="#fff" stroke-width="1.2"/><rect x="246" y="410" width="6" height="4" rx="1" fill="#141414"/><rect x="256" y="410" width="6" height="4" rx="1" fill="#141414"/>
+    <text x="171" y="414" text-anchor="middle" style="font-size:12px">Struktur</text>
+    <text x="171" y="438" text-anchor="middle" font-weight="800" style="font-size:24px;fill:#c0392b">≠</text>
+    <rect x="28" y="446" width="286" height="5" rx="2" fill="#141414"/>
+    <polygon points="171,451 155,480 187,480" fill="#fff" stroke="#141414" stroke-width="2" stroke-linejoin="round"/>
+    <line x1="145" y1="482" x2="197" y2="482" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="88" y="471" text-anchor="middle" style="font-size:13px">n-Butan</text>
+    <text x="254" y="471" text-anchor="middle" style="font-size:13px">2-Methylpropan</text>
+  </svg>
+  <ul>
+    <li><mark>Isomere</mark>: gleiche Summenformel, <mark>andere Strukturformel</mark></li>
+    <li>Alkan: <mark>gesättigt</mark> (nur Einfachbindungen)</li>
+  </ul>
+</article></div></section>
+
+<section class="slide" id="k2"><div class="fit"><article class="card" style="--tm:#c6f3cf">
+  <span class="no">2/12</span>
+  <div class="hd"><h2>Homologe Reihe</h2></div>
+  <svg viewBox="0 0 342 482" role="img" aria-label="Treppe der Alkane von Methan bis Decan mit Summenformeln und Merkhilfen">
+    <text x="32" y="18" text-anchor="middle" font-weight="800" style="font-size:11px;fill:#6b6b6b">n</text>
+    <text x="44" y="18" font-weight="800" style="font-size:11px;fill:#6b6b6b">Name</text>
+    <text x="100" y="18" font-weight="800" style="font-size:11px;fill:#6b6b6b">Formel</text>
+    <text x="150" y="18" font-weight="800" style="font-size:11px;fill:#6b6b6b">Kette (je Punkt 1 C)</text>
+    <text x="272" y="18" font-weight="800" style="font-size:11px;fill:#6b6b6b">Merkhilfe</text>
+    <path d="M146 53 H168.0 V87 H176.5 V121 H185.0 V155 H193.5 V189 H202.0 V223 H210.5 V257 H219.0 V291 H227.5 V325 H236.0 V359 H244.5" fill="none" stroke="#9a9a9a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="171" y="70" style="font-size:12px;fill:#6b6b6b">+CH<tspan dy="3.4" style="font-size:11px">2</tspan></text>
+    <text x="179.5" y="104" style="font-size:12px;fill:#6b6b6b">+CH<tspan dy="3.4" style="font-size:11px">2</tspan></text>
+    <text x="188" y="138" style="font-size:12px;fill:#6b6b6b">+CH<tspan dy="3.4" style="font-size:11px">2</tspan></text>
+    <text x="196.5" y="172" style="font-size:12px;fill:#6b6b6b">+CH<tspan dy="3.4" style="font-size:11px">2</tspan></text>
+    <text x="205" y="206" style="font-size:12px;fill:#6b6b6b">+CH<tspan dy="3.4" style="font-size:11px">2</tspan></text>
+    <text x="213.5" y="240" style="font-size:12px;fill:#6b6b6b">+CH<tspan dy="3.4" style="font-size:11px">2</tspan></text>
+    <text x="222" y="274" style="font-size:12px;fill:#6b6b6b">+CH<tspan dy="3.4" style="font-size:11px">2</tspan></text>
+    <text x="230.5" y="308" style="font-size:12px;fill:#6b6b6b">+CH<tspan dy="3.4" style="font-size:11px">2</tspan></text>
+    <text x="239" y="342" style="font-size:12px;fill:#6b6b6b">+CH<tspan dy="3.4" style="font-size:11px">2</tspan></text>
+    <text x="32" y="49" text-anchor="middle" font-weight="800" style="font-size:15px">1</text>
+    <text x="44" y="49" font-weight="800" style="font-size:13.5px">Methan</text>
+    <text x="100" y="49" style="font-size:13.5px">CH<tspan dy="3.8" style="font-size:11px">4</tspan></text>
+    <circle cx="152" cy="44" r="3.6" fill="#141414"/>
+    <text x="272" y="49" style="font-size:12px"><tspan font-weight="800">M</tspan>ein</text>
+    <text x="32" y="83" text-anchor="middle" font-weight="800" style="font-size:15px">2</text>
+    <text x="44" y="83" font-weight="800" style="font-size:13.5px">Ethan</text>
+    <text x="100" y="83" style="font-size:13.5px">C<tspan dy="3.8" style="font-size:11px">2</tspan><tspan dy="-3.8">H</tspan><tspan dy="3.8" style="font-size:11px">6</tspan></text>
+    <line x1="152" y1="78" x2="160.5" y2="78" stroke="#141414" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="152" cy="78" r="3.6" fill="#141414"/>
+    <circle cx="160.5" cy="78" r="4.2" fill="#fff27a" stroke="#141414" stroke-width="1.4"/>
+    <text x="272" y="83" style="font-size:12px"><tspan font-weight="800">E</tspan>lefant</text>
+    <text x="32" y="117" text-anchor="middle" font-weight="800" style="font-size:15px">3</text>
+    <text x="44" y="117" font-weight="800" style="font-size:13.5px">Propan</text>
+    <text x="100" y="117" style="font-size:13.5px">C<tspan dy="3.8" style="font-size:11px">3</tspan><tspan dy="-3.8">H</tspan><tspan dy="3.8" style="font-size:11px">8</tspan></text>
+    <line x1="152" y1="112" x2="169" y2="112" stroke="#141414" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="152" cy="112" r="3.6" fill="#141414"/>
+    <circle cx="160.5" cy="112" r="3.6" fill="#141414"/>
+    <circle cx="169" cy="112" r="4.2" fill="#fff27a" stroke="#141414" stroke-width="1.4"/>
+    <text x="272" y="117" style="font-size:12px"><tspan font-weight="800">P</tspan>robiert</text>
+    <text x="32" y="151" text-anchor="middle" font-weight="800" style="font-size:15px">4</text>
+    <text x="44" y="151" font-weight="800" style="font-size:13.5px">Butan</text>
+    <text x="100" y="151" style="font-size:13.5px">C<tspan dy="3.8" style="font-size:11px">4</tspan><tspan dy="-3.8">H</tspan><tspan dy="3.8" style="font-size:11px">10</tspan></text>
+    <line x1="152" y1="146" x2="177.5" y2="146" stroke="#141414" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="152" cy="146" r="3.6" fill="#141414"/>
+    <circle cx="160.5" cy="146" r="3.6" fill="#141414"/>
+    <circle cx="169" cy="146" r="3.6" fill="#141414"/>
+    <circle cx="177.5" cy="146" r="4.2" fill="#fff27a" stroke="#141414" stroke-width="1.4"/>
+    <text x="272" y="151" style="font-size:12px"><tspan font-weight="800">B</tspan>utter</text>
+    <text x="32" y="185" text-anchor="middle" font-weight="800" style="font-size:15px">5</text>
+    <text x="44" y="185" font-weight="800" style="font-size:13.5px">Pentan</text>
+    <text x="100" y="185" style="font-size:13.5px">C<tspan dy="3.8" style="font-size:11px">5</tspan><tspan dy="-3.8">H</tspan><tspan dy="3.8" style="font-size:11px">12</tspan></text>
+    <line x1="152" y1="180" x2="186" y2="180" stroke="#141414" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="152" cy="180" r="3.6" fill="#141414"/>
+    <circle cx="160.5" cy="180" r="3.6" fill="#141414"/>
+    <circle cx="169" cy="180" r="3.6" fill="#141414"/>
+    <circle cx="177.5" cy="180" r="3.6" fill="#141414"/>
+    <circle cx="186" cy="180" r="4.2" fill="#fff27a" stroke="#141414" stroke-width="1.4"/>
+    <text x="272" y="185" style="font-size:12px"><tspan font-weight="800">Penta</tspan>gon</text>
+    <text x="32" y="219" text-anchor="middle" font-weight="800" style="font-size:15px">6</text>
+    <text x="44" y="219" font-weight="800" style="font-size:13.5px">Hexan</text>
+    <text x="100" y="219" style="font-size:13.5px">C<tspan dy="3.8" style="font-size:11px">6</tspan><tspan dy="-3.8">H</tspan><tspan dy="3.8" style="font-size:11px">14</tspan></text>
+    <line x1="152" y1="214" x2="194.5" y2="214" stroke="#141414" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="152" cy="214" r="3.6" fill="#141414"/>
+    <circle cx="160.5" cy="214" r="3.6" fill="#141414"/>
+    <circle cx="169" cy="214" r="3.6" fill="#141414"/>
+    <circle cx="177.5" cy="214" r="3.6" fill="#141414"/>
+    <circle cx="186" cy="214" r="3.6" fill="#141414"/>
+    <circle cx="194.5" cy="214" r="4.2" fill="#fff27a" stroke="#141414" stroke-width="1.4"/>
+    <text x="272" y="219" style="font-size:12px"><tspan font-weight="800">Hexa</tspan>gon</text>
+    <text x="32" y="253" text-anchor="middle" font-weight="800" style="font-size:15px">7</text>
+    <text x="44" y="253" font-weight="800" style="font-size:13.5px">Heptan</text>
+    <text x="100" y="253" style="font-size:13.5px">C<tspan dy="3.8" style="font-size:11px">7</tspan><tspan dy="-3.8">H</tspan><tspan dy="3.8" style="font-size:11px">16</tspan></text>
+    <line x1="152" y1="248" x2="203" y2="248" stroke="#141414" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="152" cy="248" r="3.6" fill="#141414"/>
+    <circle cx="160.5" cy="248" r="3.6" fill="#141414"/>
+    <circle cx="169" cy="248" r="3.6" fill="#141414"/>
+    <circle cx="177.5" cy="248" r="3.6" fill="#141414"/>
+    <circle cx="186" cy="248" r="3.6" fill="#141414"/>
+    <circle cx="194.5" cy="248" r="3.6" fill="#141414"/>
+    <circle cx="203" cy="248" r="4.2" fill="#fff27a" stroke="#141414" stroke-width="1.4"/>
+    <text x="272" y="253" style="font-size:12px"><tspan font-weight="800">Hepta</tspan>thlon</text>
+    <text x="32" y="287" text-anchor="middle" font-weight="800" style="font-size:15px">8</text>
+    <text x="44" y="287" font-weight="800" style="font-size:13.5px">Octan</text>
+    <text x="100" y="287" style="font-size:13.5px">C<tspan dy="3.8" style="font-size:11px">8</tspan><tspan dy="-3.8">H</tspan><tspan dy="3.8" style="font-size:11px">18</tspan></text>
+    <line x1="152" y1="282" x2="211.5" y2="282" stroke="#141414" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="152" cy="282" r="3.6" fill="#141414"/>
+    <circle cx="160.5" cy="282" r="3.6" fill="#141414"/>
+    <circle cx="169" cy="282" r="3.6" fill="#141414"/>
+    <circle cx="177.5" cy="282" r="3.6" fill="#141414"/>
+    <circle cx="186" cy="282" r="3.6" fill="#141414"/>
+    <circle cx="194.5" cy="282" r="3.6" fill="#141414"/>
+    <circle cx="203" cy="282" r="3.6" fill="#141414"/>
+    <circle cx="211.5" cy="282" r="4.2" fill="#fff27a" stroke="#141414" stroke-width="1.4"/>
+    <text x="272" y="287" style="font-size:12px"><tspan font-weight="800">Okto</tspan>pus</text>
+    <text x="32" y="321" text-anchor="middle" font-weight="800" style="font-size:15px">9</text>
+    <text x="44" y="321" font-weight="800" style="font-size:13.5px">Nonan</text>
+    <text x="100" y="321" style="font-size:13.5px">C<tspan dy="3.8" style="font-size:11px">9</tspan><tspan dy="-3.8">H</tspan><tspan dy="3.8" style="font-size:11px">20</tspan></text>
+    <line x1="152" y1="316" x2="220" y2="316" stroke="#141414" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="152" cy="316" r="3.6" fill="#141414"/>
+    <circle cx="160.5" cy="316" r="3.6" fill="#141414"/>
+    <circle cx="169" cy="316" r="3.6" fill="#141414"/>
+    <circle cx="177.5" cy="316" r="3.6" fill="#141414"/>
+    <circle cx="186" cy="316" r="3.6" fill="#141414"/>
+    <circle cx="194.5" cy="316" r="3.6" fill="#141414"/>
+    <circle cx="203" cy="316" r="3.6" fill="#141414"/>
+    <circle cx="211.5" cy="316" r="3.6" fill="#141414"/>
+    <circle cx="220" cy="316" r="4.2" fill="#fff27a" stroke="#141414" stroke-width="1.4"/>
+    <text x="272" y="321" style="font-size:12px"><tspan font-weight="800">Non</tspan>a</text>
+    <text x="32" y="355" text-anchor="middle" font-weight="800" style="font-size:15px">10</text>
+    <text x="44" y="355" font-weight="800" style="font-size:13.5px">Decan</text>
+    <text x="100" y="355" style="font-size:13.5px">C<tspan dy="3.8" style="font-size:11px">10</tspan><tspan dy="-3.8">H</tspan><tspan dy="3.8" style="font-size:11px">22</tspan></text>
+    <line x1="152" y1="350" x2="228.5" y2="350" stroke="#141414" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="152" cy="350" r="3.6" fill="#141414"/>
+    <circle cx="160.5" cy="350" r="3.6" fill="#141414"/>
+    <circle cx="169" cy="350" r="3.6" fill="#141414"/>
+    <circle cx="177.5" cy="350" r="3.6" fill="#141414"/>
+    <circle cx="186" cy="350" r="3.6" fill="#141414"/>
+    <circle cx="194.5" cy="350" r="3.6" fill="#141414"/>
+    <circle cx="203" cy="350" r="3.6" fill="#141414"/>
+    <circle cx="211.5" cy="350" r="3.6" fill="#141414"/>
+    <circle cx="220" cy="350" r="3.6" fill="#141414"/>
+    <circle cx="228.5" cy="350" r="4.2" fill="#fff27a" stroke="#141414" stroke-width="1.4"/>
+    <text x="272" y="355" style="font-size:12px"><tspan font-weight="800">Dek</tspan>ade</text>
+    <polygon points="334,174 340.2,178.5 337.8,185.8 330.2,185.8 327.8,178.5" fill="none" stroke="#141414" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="340.5,214 337.2,219.6 330.8,219.6 327.5,214 330.8,208.4 337.2,208.4" fill="none" stroke="#141414" stroke-width="1.5" stroke-linejoin="round"/>
+    <circle cx="334" cy="279" r="4.5" fill="none" stroke="#141414" stroke-width="1.4"/>
+    <line x1="328.5" y1="283" x2="325.4" y2="290" stroke="#141414" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="330.1" y1="283" x2="327.8" y2="290" stroke="#141414" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="331.6" y1="283" x2="330.3" y2="290" stroke="#141414" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="333.2" y1="283" x2="332.8" y2="290" stroke="#141414" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="334.8" y1="283" x2="335.2" y2="290" stroke="#141414" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="336.4" y1="283" x2="337.7" y2="290" stroke="#141414" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="337.9" y1="283" x2="340.2" y2="290" stroke="#141414" stroke-width="1.1" stroke-linecap="round"/>
+    <line x1="339.5" y1="283" x2="342.6" y2="290" stroke="#141414" stroke-width="1.1" stroke-linecap="round"/>
+    <path d="M18 31 H14 V157 H18" fill="none" stroke="#141414" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="10" y="94" text-anchor="middle" font-weight="800" transform="rotate(-90 10 94)" style="font-size:11px">gasförmig (20 °C)</text>
+    <path d="M18 165 H14 V361 H18" fill="none" stroke="#141414" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="10" y="263" text-anchor="middle" font-weight="800" transform="rotate(-90 10 263)" style="font-size:11px">flüssig (20 °C)</text>
+    <text x="171" y="392" text-anchor="middle" style="font-size:12px;fill:#555">Summenformel aller Alkane:</text>
+    <rect x="96" y="400" width="150" height="42" rx="9" fill="#fff27a"/>
+    <text x="171" y="430" text-anchor="middle" font-weight="800" style="font-size:28px">C<tspan dy="7.8" style="font-size:20px">n</tspan><tspan dy="-7.8">H</tspan><tspan dy="7.8" style="font-size:20px">2n+2</tspan></text>
+    <text x="171" y="470" text-anchor="middle" style="font-size:14px">Beispiel n = 5:   H = 2 · 5 + 2 = <tspan font-weight="800">12</tspan>   →   <tspan font-weight="800">C</tspan><tspan dy="3.9" font-weight="800" style="font-size:11px">5</tspan><tspan dy="-3.9" font-weight="800">H</tspan><tspan dy="3.9" font-weight="800" style="font-size:11px">12</tspan></text>
+  </svg>
+  <ul>
+    <li><mark>C<sub>n</sub>H<sub>2n+2</sub></mark>: H = 2 × C-Zahl + 2</li>
+    <li><a class="lk" href="#k5"><mark class="b">je länger, desto höher die Siedetemp. (→ Karte 5)</mark></a></li>
+  </ul>
+</article></div></section>
+
+<section class="slide" id="k3"><div class="fit"><article class="card" style="--tm:#bfe6ff">
+  <span class="no">3/12</span>
+  <div class="hd"><h2>Formelarten</h2></div>
+  <svg viewBox="0 0 342 506" role="img" aria-label="Butan als Summenformel, Strukturformel, Halbstrukturformel und Skelettformel">
+    <text x="0" y="15" font-weight="800" style="font-size:13.5px">Butan C<tspan dy="3.8" style="font-size:11px">4</tspan><tspan dy="-3.8">H</tspan><tspan dy="3.8" style="font-size:11px">10</tspan><tspan dy="-3.8">: 4 Schreibweisen, 1 Molekül</tspan></text>
+    <rect x="1" y="26" width="340" height="54" rx="12" fill="none" stroke="#141414" stroke-width="1.6"/><circle cx="20" cy="46" r="10" fill="#fff" stroke="#141414" stroke-width="1.5"/><text x="20" y="50.5" text-anchor="middle" font-weight="800" style="font-size:12.5px">1</text><text x="38" y="51" font-weight="800" style="font-size:13.5px">Summenformel</text>
+    <text x="326" y="62" text-anchor="end" font-weight="800" style="font-size:24px">C<tspan dy="6.7" style="font-size:17px">4</tspan><tspan dy="-6.7">H</tspan><tspan dy="6.7" style="font-size:17px">10</tspan></text>
+    <rect x="1" y="90" width="340" height="150" rx="12" fill="none" stroke="#141414" stroke-width="1.6"/><circle cx="20" cy="110" r="10" fill="#fff" stroke="#141414" stroke-width="1.5"/><text x="20" y="114.5" text-anchor="middle" font-weight="800" style="font-size:12.5px">2</text><text x="38" y="115" font-weight="800" style="font-size:13.5px">Strukturformel <tspan font-weight="400" style="fill:#7a7a7a">(Valenzstrichformel)</tspan></text>
+    <line x1="74" y1="186" x2="96" y2="186" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="266" y1="186" x2="288" y2="186" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="116" y1="186" x2="146" y2="186" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="166" y1="186" x2="196" y2="186" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="216" y1="186" x2="246" y2="186" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="106" y1="176" x2="106" y2="156" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="106" y1="196" x2="106" y2="216" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="156" y1="176" x2="156" y2="156" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="156" y1="196" x2="156" y2="216" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="206" y1="176" x2="206" y2="156" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="206" y1="196" x2="206" y2="216" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="256" y1="176" x2="256" y2="156" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="256" y1="196" x2="256" y2="216" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="106" y="186" text-anchor="middle" font-weight="800" dominant-baseline="central" style="font-size:18px;fill:#141414">C</text>
+    <text x="106" y="148" text-anchor="middle" dominant-baseline="central" style="font-size:16px;fill:#7a7a7a">H</text>
+    <text x="106" y="224" text-anchor="middle" dominant-baseline="central" style="font-size:16px;fill:#7a7a7a">H</text>
+    <text x="156" y="186" text-anchor="middle" font-weight="800" dominant-baseline="central" style="font-size:18px;fill:#141414">C</text>
+    <text x="156" y="148" text-anchor="middle" dominant-baseline="central" style="font-size:16px;fill:#7a7a7a">H</text>
+    <text x="156" y="224" text-anchor="middle" dominant-baseline="central" style="font-size:16px;fill:#7a7a7a">H</text>
+    <text x="206" y="186" text-anchor="middle" font-weight="800" dominant-baseline="central" style="font-size:18px;fill:#141414">C</text>
+    <text x="206" y="148" text-anchor="middle" dominant-baseline="central" style="font-size:16px;fill:#7a7a7a">H</text>
+    <text x="206" y="224" text-anchor="middle" dominant-baseline="central" style="font-size:16px;fill:#7a7a7a">H</text>
+    <text x="256" y="186" text-anchor="middle" font-weight="800" dominant-baseline="central" style="font-size:18px;fill:#141414">C</text>
+    <text x="256" y="148" text-anchor="middle" dominant-baseline="central" style="font-size:16px;fill:#7a7a7a">H</text>
+    <text x="256" y="224" text-anchor="middle" dominant-baseline="central" style="font-size:16px;fill:#7a7a7a">H</text>
+    <text x="66" y="186" text-anchor="middle" dominant-baseline="central" style="font-size:16px;fill:#7a7a7a">H</text>
+    <text x="296" y="186" text-anchor="middle" dominant-baseline="central" style="font-size:16px;fill:#7a7a7a">H</text>
+    <rect x="1" y="250" width="340" height="74" rx="12" fill="none" stroke="#141414" stroke-width="1.6"/><circle cx="20" cy="270" r="10" fill="#fff" stroke="#141414" stroke-width="1.5"/><text x="20" y="274.5" text-anchor="middle" font-weight="800" style="font-size:12.5px">3</text><text x="38" y="275" font-weight="800" style="font-size:13.5px">Halbstrukturformel</text>
+    <text x="171" y="309" text-anchor="middle" font-weight="800" style="font-size:20px">CH<tspan dy="5.6" style="font-size:14px">3</tspan><tspan dy="-5.6">–CH</tspan><tspan dy="5.6" style="font-size:14px">2</tspan><tspan dy="-5.6">–CH</tspan><tspan dy="5.6" style="font-size:14px">2</tspan><tspan dy="-5.6">–CH</tspan><tspan dy="5.6" style="font-size:14px">3</tspan></text>
+    <rect x="1" y="334" width="340" height="170" rx="12" fill="none" stroke="#141414" stroke-width="1.6"/><circle cx="20" cy="354" r="10" fill="#fff" stroke="#141414" stroke-width="1.5"/><text x="20" y="358.5" text-anchor="middle" font-weight="800" style="font-size:12.5px">4</text><text x="38" y="359" font-weight="800" style="font-size:13.5px">Skelettformel</text>
+    <path d="M48 440 L94 408 L140 440 L186 408" fill="none" stroke="#141414" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="48" cy="440" r="6.5" fill="#fff27a" stroke="#141414" stroke-width="2"/>
+    <text x="48" y="462" text-anchor="middle" font-weight="800" style="font-size:12px;fill:#555">1</text>
+    <circle cx="94" cy="408" r="6.5" fill="#fff27a" stroke="#141414" stroke-width="2"/>
+    <text x="94" y="394" text-anchor="middle" font-weight="800" style="font-size:12px;fill:#555">2</text>
+    <circle cx="140" cy="440" r="6.5" fill="#fff27a" stroke="#141414" stroke-width="2"/>
+    <text x="140" y="462" text-anchor="middle" font-weight="800" style="font-size:12px;fill:#555">3</text>
+    <circle cx="186" cy="408" r="6.5" fill="#fff27a" stroke="#141414" stroke-width="2"/>
+    <text x="186" y="394" text-anchor="middle" font-weight="800" style="font-size:12px;fill:#555">4</text>
+    <line x1="193" y1="410" x2="233" y2="418" stroke="#8a8a8a" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="3 3"/>
+    <line x1="289" y1="443" x2="306" y2="460" stroke="#141414" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="266" cy="420" r="32" fill="#fff" stroke="#141414" stroke-width="2.4"/>
+    <text x="266" y="421" text-anchor="middle" font-weight="800" dominant-baseline="central" style="font-size:18px">C<tspan style="fill:#7a7a7a">H</tspan><tspan dy="5" style="font-size:13px;fill:#7a7a7a">3</tspan></text>
+    <text x="171" y="482" text-anchor="middle" font-weight="800" style="font-size:14px">jede Ecke + jedes Ende = 1 C</text>
+    <text x="171" y="498" text-anchor="middle" style="font-size:12.5px;fill:#555">H werden nicht gezeichnet</text>
+  </svg>
+  <ul>
+    <li><mark class="p">Skelett: Ecken zählen!</mark> (Enden auch)</li>
+    <li>alle 4 zeigen <mark>dasselbe Molekül</mark></li>
+  </ul>
+</article></div></section>
+
+<section class="slide" id="k4"><div class="fit"><article class="card" style="--tm:#ffc0da">
+  <span class="no">4/12</span>
+  <div class="hd"><h2>Van-der-Waals-Kräfte</h2></div>
+  <svg viewBox="0 0 342 458" role="img" aria-label="Comic in drei Feldern: Elektronen verteilt, temporärer Dipol, Anziehung zum Nachbarn">
+    <rect x="1" y="0" width="340" height="104" rx="12" fill="none" stroke="#141414" stroke-width="1.6"/><circle cx="20" cy="20" r="10" fill="#fff" stroke="#141414" stroke-width="1.5"/><text x="20" y="24.5" text-anchor="middle" font-weight="800" style="font-size:12.5px">1</text><text x="36" y="25" font-weight="800" style="font-size:14px">Normal</text><text x="102" y="25" style="font-size:12px"><tspan font-weight="800" style="fill:#2f5d8a">Elektronen</tspan> gleichmäßig verteilt</text>
+    <ellipse cx="92" cy="64" rx="62" ry="28" fill="#fff" stroke="#141414" stroke-width="2"/><text x="92" y="65" text-anchor="middle" font-weight="800" dominant-baseline="central" style="font-size:15px;fill:#9a9a9a">A</text><circle cx="131.9" cy="68.9" r="3.4" fill="#2f5d8a"/><circle cx="116.7" cy="76.9" r="3.4" fill="#2f5d8a"/><circle cx="92" cy="80" r="3.4" fill="#2f5d8a"/><circle cx="67.3" cy="76.9" r="3.4" fill="#2f5d8a"/><circle cx="52.1" cy="68.9" r="3.4" fill="#2f5d8a"/><circle cx="52.1" cy="59.1" r="3.4" fill="#2f5d8a"/><circle cx="67.3" cy="51.1" r="3.4" fill="#2f5d8a"/><circle cx="92" cy="48" r="3.4" fill="#2f5d8a"/><circle cx="116.7" cy="51.1" r="3.4" fill="#2f5d8a"/><circle cx="131.9" cy="59.1" r="3.4" fill="#2f5d8a"/>
+    <ellipse cx="252" cy="64" rx="62" ry="28" fill="#fff" stroke="#141414" stroke-width="2"/><text x="252" y="65" text-anchor="middle" font-weight="800" dominant-baseline="central" style="font-size:15px;fill:#9a9a9a">B</text><circle cx="291.9" cy="68.9" r="3.4" fill="#2f5d8a"/><circle cx="276.7" cy="76.9" r="3.4" fill="#2f5d8a"/><circle cx="252" cy="80" r="3.4" fill="#2f5d8a"/><circle cx="227.3" cy="76.9" r="3.4" fill="#2f5d8a"/><circle cx="212.1" cy="68.9" r="3.4" fill="#2f5d8a"/><circle cx="212.1" cy="59.1" r="3.4" fill="#2f5d8a"/><circle cx="227.3" cy="51.1" r="3.4" fill="#2f5d8a"/><circle cx="252" cy="48" r="3.4" fill="#2f5d8a"/><circle cx="276.7" cy="51.1" r="3.4" fill="#2f5d8a"/><circle cx="291.9" cy="59.1" r="3.4" fill="#2f5d8a"/>
+    <rect x="1" y="114" width="340" height="130" rx="12" fill="none" stroke="#141414" stroke-width="1.6"/><circle cx="20" cy="134" r="10" fill="#fff" stroke="#141414" stroke-width="1.5"/><text x="20" y="138.5" text-anchor="middle" font-weight="800" style="font-size:12.5px">2</text><text x="36" y="139" font-weight="800" style="font-size:14px">Zufall</text><text x="92" y="139" style="font-size:12px"><tspan font-weight="800" style="fill:#2f5d8a">Elektronen</tspan> in A rutschen nach rechts</text>
+    <ellipse cx="92" cy="178" rx="62" ry="28" fill="#fff" stroke="#141414" stroke-width="2"/><text x="92" y="179" text-anchor="middle" font-weight="800" dominant-baseline="central" style="font-size:15px;fill:#9a9a9a">A</text><circle cx="112" cy="166" r="3.4" fill="#2f5d8a"/><circle cx="122" cy="162" r="3.4" fill="#2f5d8a"/><circle cx="134" cy="168" r="3.4" fill="#2f5d8a"/><circle cx="144" cy="176" r="3.4" fill="#2f5d8a"/><circle cx="114" cy="178" r="3.4" fill="#2f5d8a"/><circle cx="126" cy="174" r="3.4" fill="#2f5d8a"/><circle cx="138" cy="186" r="3.4" fill="#2f5d8a"/><circle cx="120" cy="190" r="3.4" fill="#2f5d8a"/><circle cx="130" cy="194" r="3.4" fill="#2f5d8a"/><circle cx="110" cy="190" r="3.4" fill="#2f5d8a"/>
+    <ellipse cx="252" cy="178" rx="62" ry="28" fill="#fff" stroke="#141414" stroke-width="2"/><text x="252" y="179" text-anchor="middle" font-weight="800" dominant-baseline="central" style="font-size:15px;fill:#9a9a9a">B</text><circle cx="291.9" cy="182.9" r="3.4" fill="#2f5d8a"/><circle cx="276.7" cy="190.9" r="3.4" fill="#2f5d8a"/><circle cx="252" cy="194" r="3.4" fill="#2f5d8a"/><circle cx="227.3" cy="190.9" r="3.4" fill="#2f5d8a"/><circle cx="212.1" cy="182.9" r="3.4" fill="#2f5d8a"/><circle cx="212.1" cy="173.1" r="3.4" fill="#2f5d8a"/><circle cx="227.3" cy="165.1" r="3.4" fill="#2f5d8a"/><circle cx="252" cy="162" r="3.4" fill="#2f5d8a"/><circle cx="276.7" cy="165.1" r="3.4" fill="#2f5d8a"/><circle cx="291.9" cy="173.1" r="3.4" fill="#2f5d8a"/>
+    <text x="44" y="215" text-anchor="middle" font-weight="800" style="font-size:15px;fill:#c0392b">δ+</text><text x="140" y="215" text-anchor="middle" font-weight="800" style="font-size:15px;fill:#2f5d8a">δ−</text>
+    <text x="92" y="234" text-anchor="middle" font-weight="800" style="font-size:12.5px">= temporärer Dipol</text>
+    <rect x="1" y="254" width="340" height="152" rx="12" fill="none" stroke="#141414" stroke-width="1.6"/><circle cx="20" cy="274" r="10" fill="#fff" stroke="#141414" stroke-width="1.5"/><text x="20" y="278.5" text-anchor="middle" font-weight="800" style="font-size:12.5px">3</text><text x="36" y="279" font-weight="800" style="font-size:14px">Ansteckung</text><text x="130" y="279" style="font-size:12px">A schiebt <tspan font-weight="800" style="fill:#2f5d8a">Elektronen</tspan> in B weg</text>
+    <ellipse cx="92" cy="318" rx="62" ry="28" fill="#fff" stroke="#141414" stroke-width="2"/><text x="92" y="319" text-anchor="middle" font-weight="800" dominant-baseline="central" style="font-size:15px;fill:#9a9a9a">A</text><circle cx="112" cy="306" r="3.4" fill="#2f5d8a"/><circle cx="122" cy="302" r="3.4" fill="#2f5d8a"/><circle cx="134" cy="308" r="3.4" fill="#2f5d8a"/><circle cx="144" cy="316" r="3.4" fill="#2f5d8a"/><circle cx="114" cy="318" r="3.4" fill="#2f5d8a"/><circle cx="126" cy="314" r="3.4" fill="#2f5d8a"/><circle cx="138" cy="326" r="3.4" fill="#2f5d8a"/><circle cx="120" cy="330" r="3.4" fill="#2f5d8a"/><circle cx="130" cy="334" r="3.4" fill="#2f5d8a"/><circle cx="110" cy="330" r="3.4" fill="#2f5d8a"/>
+    <ellipse cx="252" cy="318" rx="62" ry="28" fill="#fff" stroke="#141414" stroke-width="2"/><text x="252" y="319" text-anchor="middle" font-weight="800" dominant-baseline="central" style="font-size:15px;fill:#9a9a9a">B</text><circle cx="272" cy="306" r="3.4" fill="#2f5d8a"/><circle cx="282" cy="302" r="3.4" fill="#2f5d8a"/><circle cx="294" cy="308" r="3.4" fill="#2f5d8a"/><circle cx="304" cy="316" r="3.4" fill="#2f5d8a"/><circle cx="274" cy="318" r="3.4" fill="#2f5d8a"/><circle cx="286" cy="314" r="3.4" fill="#2f5d8a"/><circle cx="298" cy="326" r="3.4" fill="#2f5d8a"/><circle cx="280" cy="330" r="3.4" fill="#2f5d8a"/><circle cx="290" cy="334" r="3.4" fill="#2f5d8a"/><circle cx="270" cy="330" r="3.4" fill="#2f5d8a"/>
+    <line x1="198" y1="318" x2="231" y2="318" stroke="#2f5d8a" stroke-width="2" stroke-linecap="round"/><polygon points="236,318 230,321.3 230,314.7" fill="#2f5d8a"/>
+    <line x1="158" y1="309" x2="186" y2="309" stroke="#c0392b" stroke-width="2.2" stroke-linecap="butt" stroke-dasharray="4 3"/>
+    <line x1="158" y1="318" x2="186" y2="318" stroke="#c0392b" stroke-width="2.2" stroke-linecap="butt" stroke-dasharray="4 3"/>
+    <line x1="158" y1="327" x2="186" y2="327" stroke="#c0392b" stroke-width="2.2" stroke-linecap="butt" stroke-dasharray="4 3"/>
+    <text x="44" y="355" text-anchor="middle" font-weight="800" style="font-size:15px;fill:#c0392b">δ+</text><text x="140" y="355" text-anchor="middle" font-weight="800" style="font-size:15px;fill:#2f5d8a">δ−</text>
+    <text x="204" y="355" text-anchor="middle" font-weight="800" style="font-size:15px;fill:#c0392b">δ+</text><text x="300" y="355" text-anchor="middle" font-weight="800" style="font-size:15px;fill:#2f5d8a">δ−</text>
+    <text x="172" y="376" text-anchor="middle" font-weight="800" style="font-size:12.5px;fill:#c0392b">schwache Anziehung</text>
+    <text x="172" y="393" text-anchor="middle" style="font-size:12px;fill:#555">nur kurz, ständig neu</text>
+    <rect x="1" y="418" width="340" height="38" rx="10" fill="#f3f3f3"/>
+    <text x="171" y="442" text-anchor="middle" style="font-size:12.5px"><tspan font-weight="800">Alkane unpolar:</tspan> EN(C) 2,5 − EN(H) 2,2 = nur 0,3</text>
+  </svg>
+  <ul>
+    <li>Alkane: <mark>NUR Van-der-Waals-Kräfte</mark></li>
+    <li><mark class="p">Kräfte (zwischen Molekülen) ≠ Bindungen (im Molekül)</mark></li>
+  </ul>
+</article></div></section>
+
+<section class="slide" id="k5"><div class="fit"><article class="card" style="--tm:#fff27a">
+  <span class="no">5/12</span>
+  <div class="hd"><h2>Siedetemperatur &amp; Verzweigung</h2></div>
+  <svg viewBox="0 0 342 470" role="img" aria-label="Diagramm Siedetemperatur gegen Kettenlänge und Vergleich n-Pentan mit 2,2-Dimethylpropan">
+    <text x="0" y="10" font-weight="800" style="font-size:11.5px">Siedetemperatur in °C</text>
+    <line x1="46" y1="20" x2="46" y2="210" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="46" y1="210" x2="334" y2="210" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="42" y1="188" x2="46" y2="188" stroke="#141414" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="39" y="192" text-anchor="end" style="font-size:11px;fill:#555">−150</text>
+    <line x1="42" y1="164" x2="46" y2="164" stroke="#141414" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="39" y="168" text-anchor="end" style="font-size:11px;fill:#555">−100</text>
+    <line x1="42" y1="140" x2="46" y2="140" stroke="#141414" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="39" y="144" text-anchor="end" style="font-size:11px;fill:#555">−50</text>
+    <line x1="42" y1="116" x2="46" y2="116" stroke="#141414" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="39" y="120" text-anchor="end" style="font-size:11px;fill:#555">0</text>
+    <line x1="42" y1="92" x2="46" y2="92" stroke="#141414" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="39" y="96" text-anchor="end" style="font-size:11px;fill:#555">50</text>
+    <line x1="42" y1="68" x2="46" y2="68" stroke="#141414" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="39" y="72" text-anchor="end" style="font-size:11px;fill:#555">100</text>
+    <line x1="42" y1="44" x2="46" y2="44" stroke="#141414" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="39" y="48" text-anchor="end" style="font-size:11px;fill:#555">150</text>
+    <line x1="62" y1="210" x2="62" y2="214" stroke="#141414" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="62" y="226" text-anchor="middle" style="font-size:11px;fill:#555">1</text>
+    <line x1="91" y1="210" x2="91" y2="214" stroke="#141414" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="91" y="226" text-anchor="middle" style="font-size:11px;fill:#555">2</text>
+    <line x1="120" y1="210" x2="120" y2="214" stroke="#141414" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="120" y="226" text-anchor="middle" style="font-size:11px;fill:#555">3</text>
+    <line x1="149" y1="210" x2="149" y2="214" stroke="#141414" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="149" y="226" text-anchor="middle" style="font-size:11px;fill:#555">4</text>
+    <line x1="178" y1="210" x2="178" y2="214" stroke="#141414" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="178" y="226" text-anchor="middle" style="font-size:11px;fill:#555">5</text>
+    <line x1="207" y1="210" x2="207" y2="214" stroke="#141414" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="207" y="226" text-anchor="middle" style="font-size:11px;fill:#555">6</text>
+    <line x1="236" y1="210" x2="236" y2="214" stroke="#141414" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="236" y="226" text-anchor="middle" style="font-size:11px;fill:#555">7</text>
+    <line x1="265" y1="210" x2="265" y2="214" stroke="#141414" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="265" y="226" text-anchor="middle" style="font-size:11px;fill:#555">8</text>
+    <line x1="294" y1="210" x2="294" y2="214" stroke="#141414" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="294" y="226" text-anchor="middle" style="font-size:11px;fill:#555">9</text>
+    <line x1="323" y1="210" x2="323" y2="214" stroke="#141414" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="323" y="226" text-anchor="middle" style="font-size:11px;fill:#555">10</text>
+    <text x="190" y="244" text-anchor="middle" font-weight="800" style="font-size:11.5px">Anzahl C-Atome</text>
+    <line x1="46" y1="106.4" x2="334" y2="106.4" stroke="#141414" stroke-width="1.4" stroke-linecap="butt" stroke-dasharray="5 4"/>
+    <text x="334" y="101.4" text-anchor="end" font-weight="800" style="font-size:11.5px">20 °C</text>
+    <text x="54" y="99.4" font-weight="800" style="font-size:11.5px;fill:#555">darüber: flüssig</text>
+    <text x="334" y="124.4" text-anchor="end" font-weight="800" style="font-size:11.5px;fill:#555">darunter: gasförmig</text>
+    <circle cx="91" cy="158.7" r="8.5" fill="#fff27a"/>
+    <circle cx="236" cy="69" r="8.5" fill="#fff27a"/>
+    <path d="M62 193.8 L91 158.7 L120 136.2 L149 116.2 L178 98.7 L207 82.9 L236 69 L265 55.5 L294 43.5 L323 32.5" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="62" cy="193.8" r="3.6" fill="#fff" stroke="#141414" stroke-width="1.6"/>
+    <circle cx="91" cy="158.7" r="3.6" fill="#fff" stroke="#141414" stroke-width="1.6"/>
+    <circle cx="120" cy="136.2" r="3.6" fill="#fff" stroke="#141414" stroke-width="1.6"/>
+    <circle cx="149" cy="116.2" r="3.6" fill="#fff" stroke="#141414" stroke-width="1.6"/>
+    <circle cx="178" cy="98.7" r="3.6" fill="#141414" stroke="#141414" stroke-width="1.6"/>
+    <circle cx="207" cy="82.9" r="3.6" fill="#141414" stroke="#141414" stroke-width="1.6"/>
+    <circle cx="236" cy="69" r="3.6" fill="#141414" stroke="#141414" stroke-width="1.6"/>
+    <circle cx="265" cy="55.5" r="3.6" fill="#141414" stroke="#141414" stroke-width="1.6"/>
+    <circle cx="294" cy="43.5" r="3.6" fill="#141414" stroke="#141414" stroke-width="1.6"/>
+    <circle cx="323" cy="32.5" r="3.6" fill="#141414" stroke="#141414" stroke-width="1.6"/>
+    <text x="101" y="176.7" font-weight="800" style="font-size:12px">Ethan −89 °C</text>
+    <text x="226" y="60" text-anchor="end" font-weight="800" style="font-size:12px">Heptan 98 °C</text>
+    <text x="80" y="272" text-anchor="middle" font-weight="800" style="font-size:13px">n-Pentan</text>
+    <rect x="18" y="282" width="124" height="13" rx="6.5" fill="#e6e6e6" stroke="#141414" stroke-width="1.8"/>
+    <rect x="18" y="308" width="124" height="13" rx="6.5" fill="#e6e6e6" stroke="#141414" stroke-width="1.8"/>
+    <line x1="26" y1="297" x2="26" y2="306" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="35" y1="297" x2="35" y2="306" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="44" y1="297" x2="44" y2="306" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="53" y1="297" x2="53" y2="306" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="62" y1="297" x2="62" y2="306" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="71" y1="297" x2="71" y2="306" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="80" y1="297" x2="80" y2="306" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="89" y1="297" x2="89" y2="306" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="98" y1="297" x2="98" y2="306" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="107" y1="297" x2="107" y2="306" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="116" y1="297" x2="116" y2="306" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="125" y1="297" x2="125" y2="306" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="134" y1="297" x2="134" y2="306" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="80" y="344" text-anchor="middle" style="font-size:12px">viel Kontakt</text>
+    <text x="80" y="368" text-anchor="middle" font-weight="800" style="font-size:18px">36 °C</text>
+    <text x="258" y="272" text-anchor="middle" font-weight="800" style="font-size:13px">2,2-Dimethylpropan</text>
+    <circle cx="233" cy="305" r="25" fill="#e6e6e6" stroke="#141414" stroke-width="1.8"/>
+    <circle cx="283" cy="305" r="25" fill="#e6e6e6" stroke="#141414" stroke-width="1.8"/>
+    <line x1="258" y1="298" x2="258" y2="312" stroke="#c0392b" stroke-width="3" stroke-linecap="round"/>
+    <text x="258" y="344" text-anchor="middle" style="font-size:12px">kaum Kontakt</text>
+    <text x="258" y="368" text-anchor="middle" font-weight="800" style="font-size:18px">9,5 °C</text>
+    <text x="171" y="298" text-anchor="middle" style="font-size:11.5px;fill:#555">beide</text>
+    <text x="171" y="313" text-anchor="middle" style="font-size:11.5px;fill:#555">C<tspan dy="3.2" style="font-size:11px">5</tspan><tspan dy="-3.2">H</tspan><tspan dy="3.2" style="font-size:11px">12</tspan></text>
+    <text x="171" y="369" text-anchor="middle" font-weight="800" style="font-size:22px">&gt;</text>
+    <rect x="1" y="386" width="340" height="80" rx="10" fill="none" stroke="#141414" stroke-width="1.4"/>
+    <text x="171" y="406" text-anchor="middle" style="font-size:12px">länger / unverzweigt → mehr Berührungsfläche</text>
+    <text x="171" y="426" text-anchor="middle" style="font-size:12px">→ stärkere VdW-Kräfte → mehr Energie zum Trennen</text>
+    <rect x="84" y="439" width="174" height="21" rx="5" fill="#fff27a"/>
+    <text x="171" y="455" text-anchor="middle" font-weight="800" style="font-size:14px">→ höhere Siedetemperatur</text>
+  </svg>
+  <ul style="font-size:17.5px">
+    <li><mark>verzweigt = kugelig = niedrigere Siedetemp.</mark></li>
+    <li>n-Butan −0,5 °C vs. 2-Methylpropan −11,7 °C</li>
+    <li><mark>längere Kette = zähflüssiger</mark> (Viskosität)</li>
+  </ul>
+</article></div></section>
+
+<section class="slide" id="k6"><div class="fit"><article class="card" style="--tm:#ffd7b0">
+  <span class="no">6/12</span>
+  <div class="hd"><h2>Löslichkeit &amp; Kräfte</h2></div>
+  <svg viewBox="0 0 342 500" role="img" aria-label="Drei Kräfte im Stärkevergleich und Bechergläser: Alkan schwimmt auf Wasser, löst sich in Benzin">
+    <text x="0" y="14" font-weight="800" style="font-size:13px">Kräfte zwischen Molekülen</text>
+    <rect x="29" y="88" width="56" height="24" rx="3" fill="#f6d3ce" stroke="#141414" stroke-width="1.8"/>
+    <text x="57" y="132" text-anchor="middle" font-weight="800" style="font-size:13px">Van-der-</text>
+    <text x="57" y="146" text-anchor="middle" font-weight="800" style="font-size:13px">Waals</text>
+    <text x="57" y="162" text-anchor="middle" style="font-size:11.5px">temporäre Dipole</text>
+    <text x="57" y="177" text-anchor="middle" style="font-size:11.5px;fill:#555">z. B. <tspan font-weight="800">Alkane</tspan></text>
+    <rect x="143" y="58" width="56" height="54" rx="3" fill="#f6d3ce" stroke="#141414" stroke-width="1.8"/>
+    <text x="171" y="132" text-anchor="middle" font-weight="800" style="font-size:13px">Dipol-</text>
+    <text x="171" y="146" text-anchor="middle" font-weight="800" style="font-size:13px">Dipol</text>
+    <text x="171" y="162" text-anchor="middle" style="font-size:11.5px">permanente Dipole</text>
+    <text x="171" y="177" text-anchor="middle" style="font-size:11.5px;fill:#555">z. B. HCl</text>
+    <rect x="257" y="22" width="56" height="90" rx="3" fill="#f6d3ce" stroke="#141414" stroke-width="1.8"/>
+    <text x="285" y="132" text-anchor="middle" font-weight="800" style="font-size:13px">Wasserstoff-</text>
+    <text x="285" y="146" text-anchor="middle" font-weight="800" style="font-size:13px">brücken</text>
+    <text x="285" y="162" text-anchor="middle" style="font-size:11.5px">H an O, N, F</text>
+    <text x="285" y="177" text-anchor="middle" style="font-size:11.5px;fill:#555">z. B. Wasser</text>
+    <line x1="14" y1="112" x2="328" y2="112" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="114" y="106" text-anchor="middle" font-weight="800" style="font-size:22px">&lt;</text>
+    <text x="228" y="106" text-anchor="middle" font-weight="800" style="font-size:22px">&lt;</text>
+    <text x="171" y="30" text-anchor="middle" font-weight="800" style="font-size:12px;fill:#555">stärker →</text>
+    <line x1="0" y1="190" x2="342" y2="190" stroke="#cfcfcf" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 4"/>
+    <rect x="1" y="198" width="222" height="40" rx="8" fill="#fff" stroke="#141414" stroke-width="1.6"/>
+    <text x="112" y="214" text-anchor="middle" style="font-size:11px"><tspan font-weight="800">Alkan:</tspan> unpolar → kommt nicht rein</text>
+    <text x="112" y="230" text-anchor="middle" style="font-size:11px">schwimmt oben (geringere Dichte)</text>
+    <line x1="112" y1="239" x2="112" y2="257" stroke="#141414" stroke-width="1.8" stroke-linecap="round"/><polygon points="112,262 108.7,256 115.3,256" fill="#141414"/>
+    <path d="M17 264 H205 V420 Q205 435 190 435 H32 Q17 435 17 420 Z" fill="#e3f0f8"/>
+    <rect x="17" y="264" width="188" height="36" rx="0" fill="#fbefc4"/>
+    <line x1="17" y1="300" x2="205" y2="300" stroke="#141414" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M28 276 L37 288 L46 276 L55 288 L64 276 L73 288" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M88 276 L97 288 L106 276 L115 288 L124 276 L133 288" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M148 276 L157 288 L166 276 L175 288 L184 276 L193 288" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M10 250 H16 V420 Q16 436 32 436 H190 Q206 436 206 420 V250 H212" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="40.9" y1="322.8" x2="36.4" y2="326.9" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="51.1" y1="322.8" x2="55.6" y2="326.9" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="46" y="318" text-anchor="middle" font-weight="800" dominant-baseline="central" style="font-size:13px">O</text>
+    <text x="32" y="331" text-anchor="middle" dominant-baseline="central" style="font-size:11.5px;fill:#7a7a7a">H</text>
+    <text x="60" y="331" text-anchor="middle" dominant-baseline="central" style="font-size:11.5px;fill:#7a7a7a">H</text>
+    <line x1="102.9" y1="322.8" x2="98.4" y2="326.9" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="113.1" y1="322.8" x2="117.6" y2="326.9" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="108" y="318" text-anchor="middle" font-weight="800" dominant-baseline="central" style="font-size:13px">O</text>
+    <text x="94" y="331" text-anchor="middle" dominant-baseline="central" style="font-size:11.5px;fill:#7a7a7a">H</text>
+    <text x="122" y="331" text-anchor="middle" dominant-baseline="central" style="font-size:11.5px;fill:#7a7a7a">H</text>
+    <line x1="164.9" y1="322.8" x2="160.4" y2="326.9" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="175.1" y1="322.8" x2="179.6" y2="326.9" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="170" y="318" text-anchor="middle" font-weight="800" dominant-baseline="central" style="font-size:13px">O</text>
+    <text x="156" y="331" text-anchor="middle" dominant-baseline="central" style="font-size:11.5px;fill:#7a7a7a">H</text>
+    <text x="184" y="331" text-anchor="middle" dominant-baseline="central" style="font-size:11.5px;fill:#7a7a7a">H</text>
+    <line x1="71.9" y1="364.8" x2="67.4" y2="368.9" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="82.1" y1="364.8" x2="86.6" y2="368.9" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="77" y="360" text-anchor="middle" font-weight="800" dominant-baseline="central" style="font-size:13px">O</text>
+    <text x="63" y="373" text-anchor="middle" dominant-baseline="central" style="font-size:11.5px;fill:#7a7a7a">H</text>
+    <text x="91" y="373" text-anchor="middle" dominant-baseline="central" style="font-size:11.5px;fill:#7a7a7a">H</text>
+    <line x1="133.9" y1="364.8" x2="129.4" y2="368.9" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="144.1" y1="364.8" x2="148.6" y2="368.9" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="139" y="360" text-anchor="middle" font-weight="800" dominant-baseline="central" style="font-size:13px">O</text>
+    <text x="125" y="373" text-anchor="middle" dominant-baseline="central" style="font-size:11.5px;fill:#7a7a7a">H</text>
+    <text x="153" y="373" text-anchor="middle" dominant-baseline="central" style="font-size:11.5px;fill:#7a7a7a">H</text>
+    <line x1="63.5" y1="337" x2="72.4" y2="352.2" stroke="#c0392b" stroke-width="2" stroke-linecap="butt" stroke-dasharray="3 3"/>
+    <line x1="90.5" y1="337" x2="81.6" y2="352.2" stroke="#c0392b" stroke-width="2" stroke-linecap="butt" stroke-dasharray="3 3"/>
+    <line x1="125.5" y1="337" x2="134.4" y2="352.2" stroke="#c0392b" stroke-width="2" stroke-linecap="butt" stroke-dasharray="3 3"/>
+    <line x1="152.5" y1="337" x2="143.6" y2="352.2" stroke="#c0392b" stroke-width="2" stroke-linecap="butt" stroke-dasharray="3 3"/>
+    <text x="111" y="403" text-anchor="middle" style="font-size:11.5px">Wasser hält über</text>
+    <text x="111" y="418" text-anchor="middle" style="font-size:11.5px"><tspan font-weight="800" style="fill:#c0392b">H-Brücken</tspan> zusammen</text>
+    <text x="285" y="258" text-anchor="middle" font-weight="800" style="font-size:12px">Alkan in Benzin</text>
+    <path d="M241 300 H329 V420 Q329 435 314 435 H256 Q241 435 241 420 Z" fill="#fbefc4"/>
+    <path d="M250 312 L258 321 L266 312 L274 321 L282 312" fill="none" stroke="#141414" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M284 330 L292 339 L300 330 L308 339 L316 330" fill="none" stroke="#141414" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M254 352 L262 361 L270 352 L278 361 L286 352" fill="none" stroke="#141414" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M290 374 L298 383 L306 374 L314 383 L322 374" fill="none" stroke="#141414" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M256 398 L264 407 L272 398 L280 407 L288 398" fill="none" stroke="#141414" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M286 410 L294 419 L302 410 L310 419 L318 410" fill="none" stroke="#141414" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M234 270 H240 V420 Q240 436 256 436 H314 Q330 436 330 420 V270 H336" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M253 449 l4 4.5 l9 -10" fill="none" stroke="#141414" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="272" y="458" font-weight="800" style="font-size:13px">löst sich</text>
+    <rect x="36" y="468" width="270" height="28" rx="6" fill="#fff27a"/>
+    <text x="171" y="488" text-anchor="middle" font-weight="800" style="font-size:16px">Gleiches löst sich in Gleichem</text>
+  </svg>
+  <ul>
+    <li>Alkane: <mark>hydrophob / lipophil</mark> (wasserfeindlich / fettliebend)</li>
+    <li><mark class="p">nicht in Wasser löslich</mark>, aber in Benzin/Öl</li>
+  </ul>
+</article></div></section>
+
+<section class="slide" id="k7"><div class="fit"><article class="card" style="--tm:#c6f3cf">
+  <span class="no">7/12</span>
+  <div class="hd"><h2>Isomere: Skelett vs. Stellung</h2></div>
+  <svg viewBox="0 0 342 500" role="img" aria-label="Pentan-Isomere als Kohlenstoffgerüst und Stellungsisomere von Brompropan">
+    <text x="0" y="15" style="font-size:15px;fill:#141414;font-weight:800">Skelettisomere <tspan style="font-weight:400;fill:#555;font-size:13px"> (Gerüst anders)</tspan></text>
+    <text x="342" y="15" text-anchor="end" style="font-size:13px;fill:#555">alle C<tspan dy="3.9" style="font-size:11px">5</tspan><tspan dy="-3.9">H</tspan><tspan dy="3.9" style="font-size:11px">12</tspan></text>
+    <rect x="2" y="57" width="120" height="30" rx="15" fill="none" stroke="#9a9a9a" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <line x1="19.5" y1="72" x2="29.5" y2="72" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="44.5" y1="72" x2="54.5" y2="72" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="69.5" y1="72" x2="79.5" y2="72" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="94.5" y1="72" x2="104.5" y2="72" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="12" y="77.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <text x="37" y="77.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <text x="62" y="77.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <text x="87" y="77.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <text x="112" y="77.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <ellipse cx="184" cy="84" rx="58" ry="32" fill="none" stroke="#9a9a9a" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <line x1="152.5" y1="72" x2="163.5" y2="72" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="178.5" y1="72" x2="189.5" y2="72" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="204.5" y1="72" x2="215.5" y2="72" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="171" y1="80" x2="171" y2="94" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="145" y="77.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <text x="171" y="77.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <text x="197" y="77.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <text x="223" y="77.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <text x="171" y="107.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <circle cx="294" cy="72" r="41" fill="none" stroke="#9a9a9a" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <line x1="275.5" y1="72" x2="286.5" y2="72" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="301.5" y1="72" x2="312.5" y2="72" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="294" y1="50" x2="294" y2="64" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="294" y1="80" x2="294" y2="94" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="268" y="77.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <text x="294" y="77.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <text x="320" y="77.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <text x="294" y="47.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <text x="294" y="107.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <text x="62" y="131" text-anchor="middle" style="font-size:11.5px;fill:#777">lang wie ein Stab</text>
+    <text x="184" y="131" text-anchor="middle" style="font-size:11.5px;fill:#777">etwas kugelig</text>
+    <text x="294" y="131" text-anchor="middle" style="font-size:11.5px;fill:#777">Kugel</text>
+    <text x="62" y="149" text-anchor="middle" style="font-size:12.5px;fill:#141414;font-weight:800">n-Pentan</text>
+    <text x="184" y="149" text-anchor="middle" style="font-size:12.5px;fill:#141414;font-weight:800">2-Methylbutan</text>
+    <text x="294" y="149" text-anchor="middle" style="font-size:12.5px;fill:#141414;font-weight:800">2,2-Dimethyl-</text>
+    <text x="294" y="163" text-anchor="middle" style="font-size:12.5px;fill:#141414;font-weight:800">propan</text>
+    <rect x="29" y="172" width="66" height="23" rx="5" fill="#fff27a"/>
+    <text x="62" y="189" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800">36 °C</text>
+    <rect x="151" y="172" width="66" height="23" rx="5" fill="#fff27a"/>
+    <text x="184" y="189" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800">28 °C</text>
+    <rect x="261" y="172" width="66" height="23" rx="5" fill="#fff27a"/>
+    <text x="294" y="189" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800">9,5 °C</text>
+    <line x1="16" y1="208" x2="330" y2="208" stroke="#141414" stroke-width="2" stroke-linecap="round"/><path d="M323.8 204.7L330 208L323.8 211.3" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="171" y="226" text-anchor="middle" style="font-size:12.5px;fill:#141414;font-weight:800">immer kugeliger → Siedetemperatur sinkt</text>
+    <line x1="0" y1="238" x2="342" y2="238" stroke="#cfcfcf" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 4"/>
+    <text x="0" y="258" style="font-size:15px;fill:#141414;font-weight:800">Stellungsisomere</text>
+    <text x="342" y="258" text-anchor="end" style="font-size:13px;fill:#555">alle C<tspan dy="3.9" style="font-size:11px">3</tspan><tspan dy="-3.9">H</tspan><tspan dy="3.9" style="font-size:11px">7</tspan><tspan dy="-3.9" style="fill:#a33a1f">Br</tspan></text>
+    <text x="0" y="275" style="font-size:12.5px;fill:#555">Gerüst gleich, nur Br sitzt woanders</text>
+    <rect x="4" y="286" width="160" height="70" rx="12" fill="#fff" stroke="#141414" stroke-width="2.2"/>
+    <rect x="146" y="296" width="12" height="26" rx="3" fill="none" stroke="#141414" stroke-width="1.6"/>
+    <line x1="34" y1="335" x2="126" y2="335" stroke="#fff27a" stroke-width="20" stroke-linecap="round"/>
+    <line x1="50" y1="335" x2="72" y2="335" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="88" y1="335" x2="110" y2="335" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="42" y="340.8" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800">C</text>
+    <text x="80" y="340.8" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800">C</text>
+    <text x="118" y="340.8" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800">C</text>
+    <line x1="42" y1="314" x2="42" y2="326" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="42" cy="302" r="11" fill="#a33a1f"/>
+    <text x="42" y="306.5" text-anchor="middle" style="font-size:12px;fill:#fff;font-weight:800">Br</text>
+    <text x="124" y="306" text-anchor="middle" style="font-size:11.5px;fill:#777">Propan</text>
+    <text x="42" y="352" text-anchor="middle" style="font-size:11.5px;fill:#555;font-weight:800">1</text>
+    <text x="80" y="352" text-anchor="middle" style="font-size:11.5px;fill:#555;font-weight:800">2</text>
+    <text x="118" y="352" text-anchor="middle" style="font-size:11.5px;fill:#555;font-weight:800">3</text>
+    <circle cx="24" cy="357" r="8.5" fill="#141414"/>
+    <circle cx="24" cy="357" r="3" fill="#fff"/>
+    <circle cx="142" cy="357" r="8.5" fill="#141414"/>
+    <circle cx="142" cy="357" r="3" fill="#fff"/>
+    <text x="84" y="384" text-anchor="middle" style="font-size:14px;fill:#141414;font-weight:800"><tspan style="fill:#a33a1f">1</tspan>-Brompropan</text>
+    <text x="84" y="400" text-anchor="middle" style="font-size:12px;fill:#555">Fahrgast Br auf Platz 1</text>
+    <rect x="178" y="286" width="160" height="70" rx="12" fill="#fff" stroke="#141414" stroke-width="2.2"/>
+    <rect x="320" y="296" width="12" height="26" rx="3" fill="none" stroke="#141414" stroke-width="1.6"/>
+    <line x1="208" y1="335" x2="300" y2="335" stroke="#fff27a" stroke-width="20" stroke-linecap="round"/>
+    <line x1="224" y1="335" x2="246" y2="335" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="262" y1="335" x2="284" y2="335" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="216" y="340.8" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800">C</text>
+    <text x="254" y="340.8" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800">C</text>
+    <text x="292" y="340.8" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800">C</text>
+    <line x1="254" y1="314" x2="254" y2="326" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="254" cy="302" r="11" fill="#a33a1f"/>
+    <text x="254" y="306.5" text-anchor="middle" style="font-size:12px;fill:#fff;font-weight:800">Br</text>
+    <text x="296" y="306" text-anchor="middle" style="font-size:11.5px;fill:#777">Propan</text>
+    <text x="216" y="352" text-anchor="middle" style="font-size:11.5px;fill:#555;font-weight:800">1</text>
+    <text x="254" y="352" text-anchor="middle" style="font-size:11.5px;fill:#555;font-weight:800">2</text>
+    <text x="292" y="352" text-anchor="middle" style="font-size:11.5px;fill:#555;font-weight:800">3</text>
+    <circle cx="198" cy="357" r="8.5" fill="#141414"/>
+    <circle cx="198" cy="357" r="3" fill="#fff"/>
+    <circle cx="316" cy="357" r="8.5" fill="#141414"/>
+    <circle cx="316" cy="357" r="3" fill="#fff"/>
+    <text x="258" y="384" text-anchor="middle" style="font-size:14px;fill:#141414;font-weight:800"><tspan style="fill:#a33a1f">2</tspan>-Brompropan</text>
+    <text x="258" y="400" text-anchor="middle" style="font-size:12px;fill:#555">Fahrgast Br auf Platz 2</text>
+    <rect x="0" y="410" width="342" height="90" rx="12" fill="#ffe3ee" stroke="#e07aa5" stroke-width="1.6"/>
+    <text x="14" y="430" style="font-size:13.5px;fill:#141414;font-weight:800">Falle: abgeknickt ist nicht verzweigt!</text>
+    <line x1="39.5" y1="454" x2="56.5" y2="454" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="64" y1="462" x2="64" y2="476" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="71.5" y1="484" x2="88.5" y2="484" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="32" y="459.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <text x="64" y="459.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <text x="64" y="489.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <text x="96" y="489.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <text x="18" y="458" text-anchor="middle" style="font-size:11.5px;fill:#555;font-weight:800">1</text>
+    <text x="78" y="448" text-anchor="middle" style="font-size:11.5px;fill:#555;font-weight:800">2</text>
+    <text x="50" y="494" text-anchor="middle" style="font-size:11.5px;fill:#555;font-weight:800">3</text>
+    <text x="110" y="488" text-anchor="middle" style="font-size:11.5px;fill:#555;font-weight:800">4</text>
+    <text x="132" y="476" text-anchor="middle" style="font-size:22px;fill:#141414;font-weight:800">=</text>
+    <line x1="161.5" y1="469" x2="171.5" y2="469" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="186.5" y1="469" x2="196.5" y2="469" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="211.5" y1="469" x2="221.5" y2="469" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="154" y="474.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <text x="179" y="474.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <text x="204" y="474.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <text x="229" y="474.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <text x="154" y="454" text-anchor="middle" style="font-size:11.5px;fill:#555;font-weight:800">1</text>
+    <text x="179" y="454" text-anchor="middle" style="font-size:11.5px;fill:#555;font-weight:800">2</text>
+    <text x="204" y="454" text-anchor="middle" style="font-size:11.5px;fill:#555;font-weight:800">3</text>
+    <text x="229" y="454" text-anchor="middle" style="font-size:11.5px;fill:#555;font-weight:800">4</text>
+    <text x="248" y="462" style="font-size:14px;fill:#141414;font-weight:800">n-Butan!</text>
+    <text x="248" y="478" style="font-size:12px;fill:#141414">kein neues</text>
+    <text x="248" y="492" style="font-size:12px;fill:#141414">Isomer</text>
+  </svg>
+  <ul>
+    <li><mark>Zahl der Isomere</mark>: Butan 2, Pentan 3, Hexan 5</li>
+    <li><a class="lk" href="#k12"><mark class="b">Stellung → wichtig bei Halogenalkanen, Karte 12</mark></a></li>
+  </ul>
+</article></div></section>
+<section class="slide" id="k8"><div class="fit"><article class="card" style="--tm:#fff27a">
+  <span class="no">8/12</span>
+  <div class="hd"><h2>Nomenklatur: Struktur → Name</h2></div>
+  <svg viewBox="0 0 342 484" role="img" aria-label="3-Ethyl-2-methylhexan mit nummerierter Hauptkette und Rezept in 5 Schritten">
+    <line x1="18" y1="96" x2="302" y2="96" stroke="#fff27a" stroke-width="26" stroke-linecap="round"/>
+    <line x1="40" y1="96" x2="72" y2="96" stroke="#141414" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="92" y1="96" x2="124" y2="96" stroke="#141414" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="144" y1="96" x2="176" y2="96" stroke="#141414" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="196" y1="96" x2="228" y2="96" stroke="#141414" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="248" y1="96" x2="280" y2="96" stroke="#141414" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="82" y1="86" x2="82" y2="52" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="82" cy="40" r="16" fill="#e1eefa" stroke="#2f5d8a" stroke-width="2"/>
+    <rect x="116" y="124" width="36" height="82" rx="16" fill="#e3f2e4" stroke="#2e7d32" stroke-width="2"/>
+    <line x1="134" y1="106" x2="134" y2="131" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="134" y1="151" x2="134" y2="177" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="30" y="102.8" text-anchor="middle" style="font-size:19px;fill:#141414;font-weight:800">C</text>
+    <text x="82" y="102.8" text-anchor="middle" style="font-size:19px;fill:#141414;font-weight:800">C</text>
+    <text x="134" y="102.8" text-anchor="middle" style="font-size:19px;fill:#141414;font-weight:800">C</text>
+    <text x="186" y="102.8" text-anchor="middle" style="font-size:19px;fill:#141414;font-weight:800">C</text>
+    <text x="238" y="102.8" text-anchor="middle" style="font-size:19px;fill:#141414;font-weight:800">C</text>
+    <text x="290" y="102.8" text-anchor="middle" style="font-size:19px;fill:#141414;font-weight:800">C</text>
+    <text x="82" y="46.8" text-anchor="middle" style="font-size:19px;fill:#141414;font-weight:800">C</text>
+    <text x="134" y="148.8" text-anchor="middle" style="font-size:19px;fill:#141414;font-weight:800">C</text>
+    <text x="134" y="192.8" text-anchor="middle" style="font-size:19px;fill:#141414;font-weight:800">C</text>
+    <text x="14" y="80" text-anchor="middle" style="font-size:13px;fill:#555;font-weight:800">1</text>
+    <text x="66" y="80" text-anchor="middle" style="font-size:13px;fill:#555;font-weight:800">2</text>
+    <text x="118" y="80" text-anchor="middle" style="font-size:13px;fill:#555;font-weight:800">3</text>
+    <text x="170" y="80" text-anchor="middle" style="font-size:13px;fill:#555;font-weight:800">4</text>
+    <text x="222" y="80" text-anchor="middle" style="font-size:13px;fill:#555;font-weight:800">5</text>
+    <text x="274" y="80" text-anchor="middle" style="font-size:13px;fill:#555;font-weight:800">6</text>
+    <text x="106" y="38" style="font-size:14px;fill:#2f5d8a;font-weight:800">Methyl</text>
+    <text x="106" y="54" style="font-size:12px;fill:#555">CH<tspan dy="3.6" style="font-size:11px">3</tspan><tspan dy="-3.6"> · 1 C</tspan></text>
+    <text x="252" y="38" text-anchor="middle" style="font-size:13px;fill:#141414;font-weight:800">Hauptkette (gelb)</text>
+    <text x="252" y="55" text-anchor="middle" style="font-size:13px;fill:#141414">6 C → <tspan style="font-weight:800">hexan</tspan></text>
+    <text x="162" y="160" style="font-size:14px;fill:#2e7d32;font-weight:800">Ethyl</text>
+    <text x="162" y="176" style="font-size:12px;fill:#555">C<tspan dy="3.6" style="font-size:11px">2</tspan><tspan dy="-3.6">H</tspan><tspan dy="3.6" style="font-size:11px">5</tspan><tspan dy="-3.6"> · 2 C</tspan></text>
+    <text x="342" y="204" text-anchor="end" style="font-size:11.5px;fill:#777">H nicht gezeichnet</text>
+    <text x="171" y="240" text-anchor="middle" style="font-size:25px;fill:#141414;font-weight:800"><tspan style="fill:#2e7d32">3-Ethyl</tspan><tspan style="fill:#2f5d8a">-2-methyl</tspan>hexan</text>
+    <rect x="0" y="252" width="108" height="48" rx="8" fill="#e3f2e4" stroke="#2e7d32" stroke-width="1.6"/>
+    <text x="54" y="272" text-anchor="middle" style="font-size:15px;fill:#2e7d32;font-weight:800">3-Ethyl</text>
+    <text x="54" y="291" text-anchor="middle" style="font-size:12px;fill:#333">Ast an C3</text>
+    <rect x="117" y="252" width="108" height="48" rx="8" fill="#e1eefa" stroke="#2f5d8a" stroke-width="1.6"/>
+    <text x="171" y="272" text-anchor="middle" style="font-size:15px;fill:#2f5d8a;font-weight:800">2-methyl</text>
+    <text x="171" y="291" text-anchor="middle" style="font-size:12px;fill:#333">Ast an C2</text>
+    <rect x="234" y="252" width="108" height="48" rx="8" fill="#fff27a" stroke="#141414" stroke-width="1.6"/>
+    <text x="288" y="272" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">hexan</text>
+    <text x="288" y="291" text-anchor="middle" style="font-size:12px;fill:#333">6 C Hauptkette</text>
+    <text x="171" y="320" text-anchor="middle" style="font-size:12.5px;fill:#333">Ethyl vor methyl: alphabetisch (E vor M)</text>
+    <text x="171" y="337" text-anchor="middle" style="font-size:12px;fill:#555">Komma zwischen Zahlen · Bindestrich vor dem Wort</text>
+    <line x1="0" y1="352" x2="342" y2="352" stroke="#cfcfcf" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 4"/>
+    <circle cx="10" cy="363.5" r="9.5" fill="#141414"/><text x="10" y="367.8" text-anchor="middle" style="font-size:12px;fill:#fff;font-weight:800">1</text>
+    <text x="52" y="368" style="font-size:13px;fill:#141414"><tspan style="font-weight:800">längste Kette</tspan> suchen (darf abknicken)</text>
+    <circle cx="10" cy="390.5" r="9.5" fill="#141414"/><text x="10" y="394.8" text-anchor="middle" style="font-size:12px;fill:#fff;font-weight:800">2</text>
+    <text x="52" y="395" style="font-size:13px;fill:#141414"><tspan style="font-weight:800">Äste:</tspan> Methyl CH<tspan dy="3.9" style="font-size:11px">3</tspan><tspan dy="-3.9"> · Ethyl C</tspan><tspan dy="3.9" style="font-size:11px">2</tspan><tspan dy="-3.9">H</tspan><tspan dy="3.9" style="font-size:11px">5</tspan><tspan dy="-3.9"> · Propyl C</tspan><tspan dy="3.9" style="font-size:11px">3</tspan><tspan dy="-3.9">H</tspan><tspan dy="3.9" style="font-size:11px">7</tspan></text>
+    <circle cx="10" cy="417.5" r="9.5" fill="#141414"/><text x="10" y="421.8" text-anchor="middle" style="font-size:12px;fill:#fff;font-weight:800">3</text>
+    <text x="52" y="422" style="font-size:13px;fill:#141414"><tspan style="font-weight:800">nummerieren:</tspan> Äste kleinste Nummern</text>
+    <circle cx="10" cy="444.5" r="9.5" fill="#141414"/><text x="10" y="448.8" text-anchor="middle" style="font-size:12px;fill:#fff;font-weight:800">4</text>
+    <text x="52" y="449" style="font-size:13px;fill:#141414"><tspan style="font-weight:800">gleiche Äste:</tspan> di-, tri-, tetra- (2,2-…)</text>
+    <circle cx="10" cy="471.5" r="9.5" fill="#141414"/><text x="10" y="475.8" text-anchor="middle" style="font-size:12px;fill:#fff;font-weight:800">5</text>
+    <text x="52" y="476" style="font-size:13px;fill:#141414"><tspan style="font-weight:800">alphabetisch</tspan> (di/tri zählt nicht)</text>
+    <circle cx="31" cy="361" r="5.5" fill="none" stroke="#141414" stroke-width="1.8"/>
+    <line x1="35" y1="365" x2="40" y2="370" stroke="#141414" stroke-width="2" stroke-linecap="round"/>
+    <path d="M24 393H44M34 393V383" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="34" y="421" text-anchor="middle" style="font-size:11px;fill:#141414;font-weight:800">123</text>
+    <text x="34" y="448" text-anchor="middle" style="font-size:12px;fill:#141414;font-weight:800">di</text>
+    <text x="34" y="475" text-anchor="middle" style="font-size:11px;fill:#141414;font-weight:800">A–Z</text>
+  </svg>
+  <ul>
+    <li><mark class="p">1-Methyl… oder 2-Ethyl… am Ende?</mark> → längere Kette übersehen!</li>
+    <li>Stammname endet immer auf <mark>-an</mark></li>
+  </ul>
+</article></div></section>
+<section class="slide" id="k9"><div class="fit"><article class="card" style="--tm:#bfe6ff">
+  <span class="no">9/12</span>
+  <div class="hd"><h2>Nomenklatur: Name → Struktur</h2></div>
+  <svg viewBox="0 0 342 460" role="img" aria-label="2-Methylbutan aus dem Namen zeichnen, in drei Schritten">
+    <text x="171" y="13" text-anchor="middle" style="font-size:12.5px;fill:#141414;font-weight:800">von hinten lesen</text>
+    <line x1="326" y1="21" x2="24" y2="21" stroke="#141414" stroke-width="1.8" stroke-linecap="round"/><path d="M30.2 24.3L24 21L30.2 17.7" fill="none" stroke="#141414" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="22" y="32" width="50" height="38" rx="8" fill="#eeeeee" stroke="#141414" stroke-width="1.8"/>
+    <text x="47.0" y="58" text-anchor="middle" style="font-size:21px;fill:#141414;font-weight:800">2-</text>
+    <rect x="80" y="32" width="116" height="38" rx="8" fill="#e1eefa" stroke="#2f5d8a" stroke-width="1.8"/>
+    <text x="138.0" y="58" text-anchor="middle" style="font-size:21px;fill:#2f5d8a;font-weight:800">Methyl</text>
+    <rect x="204" y="32" width="116" height="38" rx="8" fill="#fff27a" stroke="#141414" stroke-width="1.8"/>
+    <text x="262.0" y="58" text-anchor="middle" style="font-size:21px;fill:#141414;font-weight:800">butan</text>
+    <circle cx="72" cy="32" r="9.5" fill="#141414"/><text x="72" y="36.3" text-anchor="middle" style="font-size:12px;fill:#fff;font-weight:800">3</text>
+    <circle cx="196" cy="32" r="9.5" fill="#141414"/><text x="196" y="36.3" text-anchor="middle" style="font-size:12px;fill:#fff;font-weight:800">2</text>
+    <circle cx="320" cy="32" r="9.5" fill="#141414"/><text x="320" y="36.3" text-anchor="middle" style="font-size:12px;fill:#fff;font-weight:800">1</text>
+    <text x="47" y="90" text-anchor="middle" style="font-size:13px;fill:#141414;font-weight:800">an C2</text>
+    <text x="138" y="90" text-anchor="middle" style="font-size:13px;fill:#2f5d8a;font-weight:800">Ast mit 1 C</text>
+    <text x="262" y="90" text-anchor="middle" style="font-size:13px;fill:#141414;font-weight:800">Kette: 4 C</text>
+    <rect x="0" y="102" width="164" height="96" rx="12" fill="none" stroke="#bbb" stroke-width="1.4"/>
+    <circle cx="16" cy="118" r="9.5" fill="#141414"/><text x="16" y="122.3" text-anchor="middle" style="font-size:12px;fill:#fff;font-weight:800">1</text>
+    <text x="32" y="123" style="font-size:13px;fill:#141414;font-weight:800">Kette zeichnen</text>
+    <line x1="23" y1="166" x2="141" y2="166" stroke="#fff27a" stroke-width="22" stroke-linecap="round"/>
+    <line x1="39.5" y1="166" x2="56.5" y2="166" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="73.5" y1="166" x2="90.5" y2="166" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="107.5" y1="166" x2="124.5" y2="166" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="31" y="172.1" text-anchor="middle" style="font-size:17px;fill:#141414;font-weight:800">C</text>
+    <text x="65" y="172.1" text-anchor="middle" style="font-size:17px;fill:#141414;font-weight:800">C</text>
+    <text x="99" y="172.1" text-anchor="middle" style="font-size:17px;fill:#141414;font-weight:800">C</text>
+    <text x="133" y="172.1" text-anchor="middle" style="font-size:17px;fill:#141414;font-weight:800">C</text>
+    <text x="18" y="151" text-anchor="middle" style="font-size:12px;fill:#555;font-weight:800">1</text>
+    <text x="52" y="151" text-anchor="middle" style="font-size:12px;fill:#555;font-weight:800">2</text>
+    <text x="86" y="151" text-anchor="middle" style="font-size:12px;fill:#555;font-weight:800">3</text>
+    <text x="120" y="151" text-anchor="middle" style="font-size:12px;fill:#555;font-weight:800">4</text>
+    <rect x="178" y="102" width="164" height="96" rx="12" fill="none" stroke="#bbb" stroke-width="1.4"/>
+    <circle cx="194" cy="118" r="9.5" fill="#141414"/><text x="194" y="122.3" text-anchor="middle" style="font-size:12px;fill:#fff;font-weight:800">2</text>
+    <text x="210" y="123" style="font-size:13px;fill:#141414;font-weight:800">Ast an C2</text>
+    <line x1="201" y1="152" x2="319" y2="152" stroke="#fff27a" stroke-width="22" stroke-linecap="round"/>
+    <line x1="217.5" y1="152" x2="234.5" y2="152" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="251.5" y1="152" x2="268.5" y2="152" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="285.5" y1="152" x2="302.5" y2="152" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="243" y1="161" x2="243" y2="170" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="243" cy="182" r="12" fill="#e1eefa" stroke="#2f5d8a" stroke-width="1.8"/>
+    <text x="209" y="158.1" text-anchor="middle" style="font-size:17px;fill:#141414;font-weight:800">C</text>
+    <text x="243" y="158.1" text-anchor="middle" style="font-size:17px;fill:#141414;font-weight:800">C</text>
+    <text x="277" y="158.1" text-anchor="middle" style="font-size:17px;fill:#141414;font-weight:800">C</text>
+    <text x="311" y="158.1" text-anchor="middle" style="font-size:17px;fill:#141414;font-weight:800">C</text>
+    <text x="243" y="188.1" text-anchor="middle" style="font-size:17px;fill:#141414;font-weight:800">C</text>
+    <text x="196" y="137" text-anchor="middle" style="font-size:12px;fill:#555;font-weight:800">1</text>
+    <text x="230" y="137" text-anchor="middle" style="font-size:12px;fill:#555;font-weight:800">2</text>
+    <text x="264" y="137" text-anchor="middle" style="font-size:12px;fill:#555;font-weight:800">3</text>
+    <text x="298" y="137" text-anchor="middle" style="font-size:12px;fill:#555;font-weight:800">4</text>
+    <text x="262" y="187" style="font-size:12px;fill:#2f5d8a;font-weight:800">Methyl</text>
+    <rect x="0" y="208" width="342" height="112" rx="12" fill="none" stroke="#bbb" stroke-width="1.4"/>
+    <circle cx="16" cy="224" r="9.5" fill="#141414"/><text x="16" y="228.3" text-anchor="middle" style="font-size:12px;fill:#fff;font-weight:800">3</text>
+    <text x="32" y="229" style="font-size:13px;fill:#141414;font-weight:800">mit H auffüllen</text>
+    <text x="332" y="229" text-anchor="end" style="font-size:12.5px;fill:#c0397a;font-weight:800">jedes C: 4 Striche</text>
+    <text x="72" y="274" text-anchor="end" style="font-size:17px;fill:#141414;font-weight:800"><tspan style="fill:#7d7d7d">H</tspan><tspan dy="5.1" style="fill:#7d7d7d;font-size:12.2px">3</tspan><tspan dy="-5.1">C</tspan></text>
+    <text x="112" y="274" style="font-size:17px;fill:#141414;font-weight:800">C<tspan style="fill:#7d7d7d">H</tspan></text>
+    <text x="170" y="274" style="font-size:17px;fill:#141414;font-weight:800">C<tspan style="fill:#7d7d7d">H</tspan><tspan dy="5.1" style="fill:#7d7d7d;font-size:12.2px">2</tspan></text>
+    <text x="228" y="274" style="font-size:17px;fill:#141414;font-weight:800">C<tspan style="fill:#7d7d7d">H</tspan><tspan dy="5.1" style="fill:#7d7d7d;font-size:12.2px">3</tspan></text>
+    <line x1="77" y1="268" x2="107" y2="268" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="141" y1="268" x2="166" y2="268" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="206" y1="268" x2="224" y2="268" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="118" y1="279" x2="118" y2="290" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="112" y="308" style="font-size:17px;fill:#141414;font-weight:800">C<tspan style="fill:#7d7d7d">H</tspan><tspan dy="5.1" style="fill:#7d7d7d;font-size:12.2px">3</tspan></text>
+    <rect x="188" y="288" width="150" height="24" rx="6" fill="#fff27a"/>
+    <text x="196" y="305" style="font-size:13px;fill:#141414;font-weight:800">5 C, 12 H = C<tspan dy="3.9" style="font-size:11px">5</tspan><tspan dy="-3.9">H</tspan><tspan dy="3.9" style="font-size:11px">12</tspan></text>
+    <path d="M318 299l5 5l9 -11" fill="none" stroke="#141414" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="0" y="330" width="342" height="128" rx="12" fill="none" stroke="#bbb" stroke-width="1.4"/>
+    <line x1="42" y1="404" x2="130" y2="404" stroke="#fff27a" stroke-width="22" stroke-linecap="round"/>
+    <line x1="58.5" y1="404" x2="77.5" y2="404" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="94.5" y1="404" x2="113.5" y2="404" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="86" y1="395" x2="86" y2="378" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="86" y1="413" x2="86" y2="430" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="86" cy="366" r="12" fill="#e1eefa" stroke="#2f5d8a" stroke-width="1.8"/>
+    <circle cx="86" cy="442" r="12" fill="#e1eefa" stroke="#2f5d8a" stroke-width="1.8"/>
+    <text x="50" y="410.1" text-anchor="middle" style="font-size:17px;fill:#141414;font-weight:800">C</text>
+    <text x="86" y="410.1" text-anchor="middle" style="font-size:17px;fill:#141414;font-weight:800">C</text>
+    <text x="122" y="410.1" text-anchor="middle" style="font-size:17px;fill:#141414;font-weight:800">C</text>
+    <text x="86" y="372.1" text-anchor="middle" style="font-size:17px;fill:#141414;font-weight:800">C</text>
+    <text x="86" y="448.1" text-anchor="middle" style="font-size:17px;fill:#141414;font-weight:800">C</text>
+    <text x="36" y="390" text-anchor="middle" style="font-size:12px;fill:#555;font-weight:800">1</text>
+    <text x="72" y="390" text-anchor="middle" style="font-size:12px;fill:#555;font-weight:800">2</text>
+    <text x="108" y="390" text-anchor="middle" style="font-size:12px;fill:#555;font-weight:800">3</text>
+    <text x="162" y="354" style="font-size:12px;fill:#555;font-weight:800">Noch eins:</text>
+    <text x="162" y="373" style="font-size:15px;fill:#141414;font-weight:800">2,2-Dimethylpropan</text>
+    <text x="162" y="396" style="font-size:13px;fill:#141414">propan → Kette 3 C</text>
+    <text x="162" y="416" style="font-size:13px;fill:#141414">2,2-di<tspan style="fill:#2f5d8a">methyl</tspan> → 2 Äste,</text>
+    <text x="162" y="432" style="font-size:13px;fill:#141414">beide an C2</text>
+    <text x="162" y="452" style="font-size:11.5px;fill:#555">= C<tspan dy="3.4" style="font-size:11px">5</tspan><tspan dy="-3.4">H</tspan><tspan dy="3.4" style="font-size:11px">12</tspan><tspan dy="-3.4">, auch ein Pentan-Isomer</tspan></text>
+  </svg>
+  <ul>
+    <li><mark>Jedes C braucht 4 Striche</mark></li>
+    <li><a class="lk" href="#k7"><mark class="b">2-Methylbutan ist ein Isomer von Pentan, Karte 7</mark></a></li>
+  </ul>
+</article></div></section>
+<section class="slide" id="k10"><div class="fit"><article class="card" style="--tm:#ffd7b0">
+  <span class="no">10/12</span>
+  <div class="hd"><h2>Versuch: Heptan + Brom im Licht</h2></div>
+  <svg viewBox="0 0 342 496" role="img" aria-label="Versuch Heptan und Brom im Licht: Beobachtung, Deutung, Ergebnis">
+    <path d="M26 88V135A15 15 0 0 0 56 135V88Z" fill="#a33a1f" stroke="#a33a1f" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M26 46V135.0A15.0 15.0 0 0 0 56 135.0V46" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="22" y1="46" x2="60" y2="46" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="41" y="170" text-anchor="middle" style="font-size:13px;fill:#141414;font-weight:800">vorher</text>
+    <text x="41" y="185" text-anchor="middle" style="font-size:12px;fill:#a33a1f;font-weight:800">rotbraun</text>
+    <circle cx="104" cy="72" r="10" fill="#fff27a" stroke="#141414" stroke-width="1.8"/>
+    <line x1="118.0" y1="72.0" x2="123.0" y2="72.0" stroke="#141414" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="113.9" y1="81.9" x2="117.4" y2="85.4" stroke="#141414" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="104.0" y1="86.0" x2="104.0" y2="91.0" stroke="#141414" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="94.1" y1="81.9" x2="90.6" y2="85.4" stroke="#141414" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="90.0" y1="72.0" x2="85.0" y2="72.0" stroke="#141414" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="94.1" y1="62.1" x2="90.6" y2="58.6" stroke="#141414" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="104.0" y1="58.0" x2="104.0" y2="53.0" stroke="#141414" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="113.9" y1="62.1" x2="117.4" y2="58.6" stroke="#141414" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="70" y1="108" x2="140" y2="108" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/><path d="M133.8 104.7L140 108L133.8 111.3" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="105" y="126" text-anchor="middle" style="font-size:13px;fill:#141414;font-weight:800">Licht</text>
+    <path d="M152 88V135A15 15 0 0 0 182 135V88Z" fill="#f4f4f4" stroke="#9a9a9a" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="153" y1="88" x2="181" y2="88" stroke="#9a9a9a" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M152 46V135.0A15.0 15.0 0 0 0 182 135.0V46" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="148" y1="46" x2="186" y2="46" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="167" y="170" text-anchor="middle" style="font-size:13px;fill:#141414;font-weight:800">nachher</text>
+    <text x="167" y="185" text-anchor="middle" style="font-size:12px;fill:#555;font-weight:800">farblos</text>
+    <path d="M161 41q-4 -4 0 -8q4 -4 0 -8" fill="none" stroke="#9a9a9a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M173 41q-4 -4 0 -8q4 -4 0 -8" fill="none" stroke="#9a9a9a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="145" y="9" width="44" height="9" rx="2" fill="#c0392b" stroke="#141414" stroke-width="1.2"/>
+    <text x="198" y="15" style="font-size:12px;fill:#141414">pH-Papier (feucht)</text>
+    <text x="198" y="31" style="font-size:12px;fill:#141414;font-weight:800">→ rot = sauer: <tspan style="fill:#a33a1f">HBr</tspan></text>
+    <path d="M188 42Q282 44 292 100" fill="none" stroke="#9a9a9a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/><path d="M294.1 93.3L292 100L287.7 94.5" fill="none" stroke="#9a9a9a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="220" y="64" text-anchor="middle" style="font-size:11.5px;fill:#777">Gas</text>
+    <path d="M262 116V146Q262 152 268 152H316Q322 152 322 146V116Z" fill="#e8f0f7" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M258 92H262V146Q262 152 268 152H316Q322 152 322 146V92H326" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="272" cy="147" r="2.4" fill="#fffdf5" stroke="#888" stroke-width="1"/>
+    <circle cx="280" cy="145" r="2.4" fill="#fffdf5" stroke="#888" stroke-width="1"/>
+    <circle cx="289" cy="147" r="2.4" fill="#fffdf5" stroke="#888" stroke-width="1"/>
+    <circle cx="298" cy="145" r="2.4" fill="#fffdf5" stroke="#888" stroke-width="1"/>
+    <circle cx="307" cy="147" r="2.4" fill="#fffdf5" stroke="#888" stroke-width="1"/>
+    <circle cx="314" cy="145" r="2.4" fill="#fffdf5" stroke="#888" stroke-width="1"/>
+    <circle cx="276" cy="140" r="2.4" fill="#fffdf5" stroke="#888" stroke-width="1"/>
+    <circle cx="293" cy="140" r="2.4" fill="#fffdf5" stroke="#888" stroke-width="1"/>
+    <circle cx="305" cy="139" r="2.4" fill="#fffdf5" stroke="#888" stroke-width="1"/>
+    <circle cx="285" cy="133" r="2.4" fill="#fffdf5" stroke="#888" stroke-width="1"/>
+    <circle cx="300" cy="130" r="2.4" fill="#fffdf5" stroke="#888" stroke-width="1"/>
+    <circle cx="270" cy="134" r="2.4" fill="#fffdf5" stroke="#888" stroke-width="1"/>
+    <text x="292" y="170" text-anchor="middle" style="font-size:12.5px;fill:#141414;font-weight:800">Silbernitrat</text>
+    <text x="292" y="185" text-anchor="middle" style="font-size:12px;fill:#555;font-weight:800">Niederschlag</text>
+    <text x="8" y="214" style="font-size:13px;fill:#141414;font-weight:800">Beobachtung</text>
+    <text x="204" y="214" style="font-size:13px;fill:#141414;font-weight:800">Deutung</text>
+    <line x1="0" y1="222" x2="342" y2="222" stroke="#141414" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="44" y="249" style="font-size:14px;fill:#141414;font-weight:800">entfärbt</text>
+    <line x1="158" y1="244" x2="190" y2="244" stroke="#141414" stroke-width="2" stroke-linecap="round"/><path d="M183.8 240.7L190 244L183.8 247.3" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="204" y="244" style="font-size:14px;fill:#141414;font-weight:800">Brom reagiert</text>
+    <text x="204" y="259" style="font-size:11.5px;fill:#555">wird verbraucht</text>
+    <text x="44" y="293" style="font-size:14px;fill:#141414;font-weight:800">pH-Papier rot</text>
+    <line x1="158" y1="288" x2="190" y2="288" stroke="#141414" stroke-width="2" stroke-linecap="round"/><path d="M183.8 284.7L190 288L183.8 291.3" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="204" y="288" style="font-size:14px;fill:#141414;font-weight:800"><tspan style="fill:#a33a1f">HBr</tspan> entsteht</text>
+    <text x="204" y="303" style="font-size:11.5px;fill:#555">sauer</text>
+    <text x="44" y="332" style="font-size:14px;fill:#141414;font-weight:800">Niederschlag</text>
+    <text x="44" y="347" style="font-size:11.5px;fill:#555">mit Silbernitrat</text>
+    <line x1="158" y1="332" x2="190" y2="332" stroke="#141414" stroke-width="2" stroke-linecap="round"/><path d="M183.8 328.7L190 332L183.8 335.3" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="204" y="332" style="font-size:14px;fill:#141414;font-weight:800">Bromid-Ionen</text>
+    <text x="204" y="347" style="font-size:11.5px;fill:#555"><tspan style="fill:#a33a1f">Br</tspan><tspan dy="-4.8" style="fill:#a33a1f;font-size:11px">−</tspan><tspan dy="4.8"> nachgewiesen</tspan></text>
+    <line x1="0" y1="268" x2="342" y2="268" stroke="#d5d5d5" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+    <line x1="0" y1="312" x2="342" y2="312" stroke="#d5d5d5" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+    <rect x="4" y="238" width="12" height="12" rx="2" fill="#a33a1f"/>
+    <line x1="19" y1="244" x2="22" y2="244" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <rect x="25" y="238" width="12" height="12" rx="2" fill="#fff" stroke="#141414" stroke-width="1.4"/>
+    <rect x="6" y="283" width="30" height="8" rx="2" fill="#c0392b" stroke="#141414" stroke-width="1"/>
+    <path d="M8 322V340Q8 344 12 344H32Q36 344 36 340V322" fill="none" stroke="#141414" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="14" cy="340" r="2" fill="#fffdf5" stroke="#888" stroke-width="1"/>
+    <circle cx="20" cy="340" r="2" fill="#fffdf5" stroke="#888" stroke-width="1"/>
+    <circle cx="26" cy="340" r="2" fill="#fffdf5" stroke="#888" stroke-width="1"/>
+    <circle cx="31" cy="340" r="2" fill="#fffdf5" stroke="#888" stroke-width="1"/>
+    <rect x="0" y="372" width="342" height="124" rx="12" fill="#fffbe0" stroke="#141414" stroke-width="1.8"/>
+    <text x="14" y="392" style="font-size:13px;fill:#141414;font-weight:800">Ergebnis: ein H wird durch Br ersetzt</text>
+    <text x="40" y="420" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800">C<tspan dy="4.8" style="font-size:11.5px">7</tspan><tspan dy="-4.8">H</tspan><tspan dy="4.8" style="font-size:11.5px">16</tspan></text>
+    <text x="78" y="420" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800">+</text>
+    <text x="106" y="420" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800"><tspan style="fill:#a33a1f">Br</tspan><tspan dy="4.8" style="fill:#a33a1f;font-size:11.5px">2</tspan></text>
+    <line x1="130" y1="415" x2="176" y2="415" stroke="#141414" stroke-width="2" stroke-linecap="round"/><path d="M169.8 411.7L176 415L169.8 418.3" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="153" y="408" text-anchor="middle" style="font-size:11.5px;fill:#555;font-weight:800">Licht</text>
+    <text x="224" y="420" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800">C<tspan dy="4.8" style="font-size:11.5px">7</tspan><tspan dy="-4.8">H</tspan><tspan dy="4.8" style="font-size:11.5px">15</tspan><tspan dy="-4.8" style="fill:#a33a1f">Br</tspan></text>
+    <text x="270" y="420" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800">+</text>
+    <text x="306" y="420" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800">H<tspan style="fill:#a33a1f">Br</tspan></text>
+    <text x="40" y="438" text-anchor="middle" style="font-size:11.5px;fill:#555">Heptan</text>
+    <text x="106" y="438" text-anchor="middle" style="font-size:11.5px;fill:#555">Brom</text>
+    <text x="224" y="438" text-anchor="middle" style="font-size:11.5px;fill:#555">Bromheptan</text>
+    <text x="224" y="452" text-anchor="middle" style="font-size:11.5px;fill:#141414;font-weight:800">= Halogenalkan</text>
+    <text x="306" y="438" text-anchor="middle" style="font-size:11.5px;fill:#555">Gas, sauer</text>
+    <line x1="18" y1="472" x2="28" y2="472" stroke="#141414" stroke-width="2" stroke-linecap="round"/>
+    <line x1="36" y1="455" x2="36" y2="464" stroke="#141414" stroke-width="2" stroke-linecap="round"/>
+    <line x1="36" y1="480" x2="36" y2="489" stroke="#141414" stroke-width="2" stroke-linecap="round"/>
+    <text x="36" y="477.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <line x1="44" y1="472" x2="58" y2="472" stroke="#141414" stroke-width="2" stroke-linecap="round"/>
+    <text x="66" y="477.4" text-anchor="middle" style="font-size:15px;fill:#7d7d7d;font-weight:800">H</text>
+    <line x1="82" y1="472" x2="106" y2="472" stroke="#141414" stroke-width="2" stroke-linecap="round"/><path d="M99.8 468.7L106 472L99.8 475.3" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="124" y1="472" x2="134" y2="472" stroke="#141414" stroke-width="2" stroke-linecap="round"/>
+    <line x1="142" y1="455" x2="142" y2="464" stroke="#141414" stroke-width="2" stroke-linecap="round"/>
+    <line x1="142" y1="480" x2="142" y2="489" stroke="#141414" stroke-width="2" stroke-linecap="round"/>
+    <text x="142" y="477.4" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">C</text>
+    <line x1="150" y1="472" x2="161" y2="472" stroke="#141414" stroke-width="2" stroke-linecap="round"/>
+    <text x="175" y="477.4" text-anchor="middle" style="font-size:15px;fill:#a33a1f;font-weight:800">Br</text>
+    <text x="203" y="478" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800">=</text>
+    <rect x="214" y="459" width="122" height="26" rx="6" fill="#fff27a"/>
+    <text x="275" y="478" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800">Substitution</text>
+  </svg>
+  <ul>
+    <li><mark>Substitution</mark> = Austausch H gegen Halogen</li>
+    <li>braucht <mark>Licht</mark></li>
+  </ul>
+</article></div></section>
+<section class="slide" id="k11"><div class="fit"><article class="card" style="--tm:#ffc0da">
+  <span class="no">11/12</span>
+  <div class="hd"><h2>Radikalische Substitution</h2></div>
+  <svg viewBox="0 0 342 532" role="img" aria-label="Radikalische Substitution von Methan mit Brom: Start, Kette als Kreislauf, Abbruch">
+    <rect x="0" y="0" width="342" height="130" rx="12" fill="none" stroke="#bbb" stroke-width="1.4"/>
+    <rect x="10" y="10" width="64" height="20" rx="10" fill="#141414"/><text x="42.0" y="24.5" text-anchor="middle" style="font-size:12px;fill:#fff;font-weight:800">1 Start</text>
+    <path d="M100 6L86 26H94L74 47L102 20H94L110 6Z" fill="#fff27a" stroke="#141414" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="114" y="22" style="font-size:12.5px;fill:#141414;font-weight:800">Licht</text>
+    <circle cx="48" cy="64" r="16" fill="#f6e0d8" stroke="#a33a1f" stroke-width="1.8"/>
+    <text x="48" y="69" text-anchor="middle" style="font-size:14px;fill:#a33a1f;font-weight:800">Br</text>
+    <circle cx="94" cy="64" r="16" fill="#f6e0d8" stroke="#a33a1f" stroke-width="1.8"/>
+    <text x="94" y="69" text-anchor="middle" style="font-size:14px;fill:#a33a1f;font-weight:800">Br</text>
+    <circle cx="71" cy="59" r="2.6" fill="#2f5d8a"/>
+    <circle cx="71" cy="69" r="2.6" fill="#2f5d8a"/>
+    <line x1="124" y1="64" x2="160" y2="64" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/><path d="M153.8 60.7L160 64L153.8 67.3" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="236" y="32" text-anchor="middle" style="font-size:12.5px;fill:#141414;font-weight:800">2 Brom-Radikale</text>
+    <circle cx="192" cy="64" r="16" fill="#f6e0d8" stroke="#a33a1f" stroke-width="1.8"/>
+    <text x="192" y="69" text-anchor="middle" style="font-size:14px;fill:#a33a1f;font-weight:800">Br</text>
+    <circle cx="212" cy="58" r="5.5" fill="#fff27a"/><circle cx="212" cy="58" r="2.6" fill="#2f5d8a"/>
+    <text x="236" y="70" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800">+</text>
+    <circle cx="280" cy="64" r="16" fill="#f6e0d8" stroke="#a33a1f" stroke-width="1.8"/>
+    <text x="280" y="69" text-anchor="middle" style="font-size:14px;fill:#a33a1f;font-weight:800">Br</text>
+    <circle cx="260" cy="58" r="5.5" fill="#fff27a"/><circle cx="260" cy="58" r="2.6" fill="#2f5d8a"/>
+    <rect x="8" y="88" width="326" height="36" rx="8" fill="#fffbe0" stroke="#141414" stroke-width="1.2"/>
+    <circle cx="22" cy="106" r="5.5" fill="#fff27a"/><circle cx="22" cy="106" r="2.6" fill="#2f5d8a"/>
+    <text x="36" y="103" style="font-size:12px;fill:#141414;font-weight:800">Radikal = Teilchen mit ungepaartem Elektron</text>
+    <text x="36" y="118" style="font-size:12px;fill:#141414">→ sehr reaktiv</text>
+    <rect x="0" y="138" width="342" height="240" rx="12" fill="none" stroke="#bbb" stroke-width="1.4"/>
+    <rect x="10" y="148" width="64" height="20" rx="10" fill="#141414"/><text x="42.0" y="162.5" text-anchor="middle" style="font-size:12px;fill:#fff;font-weight:800">2 Kette</text>
+    <circle cx="62" cy="238" r="24" fill="#f6e0d8" stroke="#a33a1f" stroke-width="1.8"/>
+    <text x="62" y="243" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800"><tspan style="fill:#a33a1f">Br</tspan><tspan style="fill:#2f5d8a;stroke:#fff27a;stroke-width:6px;paint-order:stroke;stroke-linejoin:round;font-weight:800"> •</tspan></text>
+    <circle cx="280" cy="238" r="27" fill="#f1f1f1" stroke="#141414" stroke-width="1.6"/>
+    <text x="280" y="243" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800"><tspan style="fill:#2f5d8a;stroke:#fff27a;stroke-width:6px;paint-order:stroke;stroke-linejoin:round;font-weight:800">• </tspan>CH<tspan dy="4.5" style="font-size:11px">3</tspan></text>
+    <path d="M88 224Q171 160 254 224" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M251.1 217.6L254 224L247.1 222.8" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M254 252Q171 316 88 252" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M90.9 258.4L88 252L94.9 253.2" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="112" y1="172" x2="126" y2="198" stroke="#141414" stroke-width="1.8" stroke-linecap="round"/><path d="M126.0 191.0L126 198L120.2 194.1" fill="none" stroke="#141414" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="104" y="166" text-anchor="middle" style="font-size:14px;fill:#141414;font-weight:800">+ CH<tspan dy="4.2" style="font-size:11px">4</tspan></text>
+    <line x1="216" y1="198" x2="230" y2="172" stroke="#141414" stroke-width="1.8" stroke-linecap="round"/><path d="M224.2 175.9L230 172L230.0 179.0" fill="none" stroke="#141414" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="248" y="166" text-anchor="middle" style="font-size:14px;fill:#141414;font-weight:800">H<tspan style="fill:#a33a1f">Br</tspan></text>
+    <line x1="230" y1="304" x2="216" y2="278" stroke="#141414" stroke-width="1.8" stroke-linecap="round"/><path d="M216.0 285.0L216 278L221.8 281.9" fill="none" stroke="#141414" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="240" y="318" text-anchor="middle" style="font-size:14px;fill:#141414;font-weight:800">+ <tspan style="fill:#a33a1f">Br</tspan><tspan dy="4.2" style="fill:#a33a1f;font-size:11px">2</tspan></text>
+    <line x1="126" y1="278" x2="112" y2="304" stroke="#141414" stroke-width="1.8" stroke-linecap="round"/><path d="M117.8 300.1L112 304L112.0 297.0" fill="none" stroke="#141414" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="100" y="318" text-anchor="middle" style="font-size:14px;fill:#141414;font-weight:800">CH<tspan dy="4.2" style="font-size:11px">3</tspan><tspan dy="-4.2" style="fill:#a33a1f">Br</tspan></text>
+    <text x="171" y="226" text-anchor="middle" style="font-size:13px;fill:#141414;font-weight:800"><tspan style="fill:#a33a1f">Br</tspan><tspan style="fill:#2f5d8a;stroke:#fff27a;stroke-width:6px;paint-order:stroke;stroke-linejoin:round;font-weight:800"> •</tspan> entsteht neu</text>
+    <text x="171" y="242" text-anchor="middle" style="font-size:12.5px;fill:#141414">→ Kette läuft</text>
+    <text x="171" y="257" text-anchor="middle" style="font-size:12.5px;fill:#141414">von allein weiter</text>
+    <text x="14" y="342" style="font-size:13.5px;fill:#141414;font-weight:800"><tspan style="fill:#a33a1f">Br</tspan><tspan style="fill:#2f5d8a;stroke:#fff27a;stroke-width:6px;paint-order:stroke;stroke-linejoin:round;font-weight:800"> •</tspan> + CH<tspan dy="4.0" style="font-size:11px">4</tspan><tspan dy="-4.0"> → H</tspan><tspan style="fill:#a33a1f">Br</tspan> + <tspan style="fill:#2f5d8a;stroke:#fff27a;stroke-width:6px;paint-order:stroke;stroke-linejoin:round;font-weight:800">• </tspan>CH<tspan dy="4.0" style="font-size:11px">3</tspan></text>
+    <text x="14" y="364" style="font-size:13.5px;fill:#141414;font-weight:800"><tspan style="fill:#2f5d8a;stroke:#fff27a;stroke-width:6px;paint-order:stroke;stroke-linejoin:round;font-weight:800">• </tspan>CH<tspan dy="4.0" style="font-size:11px">3</tspan><tspan dy="-4.0"> + </tspan><tspan style="fill:#a33a1f">Br</tspan><tspan dy="4.0" style="fill:#a33a1f;font-size:11px">2</tspan><tspan dy="-4.0"> → CH</tspan><tspan dy="4.0" style="font-size:11px">3</tspan><tspan dy="-4.0" style="fill:#a33a1f">Br</tspan> + <tspan style="fill:#a33a1f">Br</tspan><tspan style="fill:#2f5d8a;stroke:#fff27a;stroke-width:6px;paint-order:stroke;stroke-linejoin:round;font-weight:800"> •</tspan></text>
+    <text x="340" y="335" text-anchor="end" style="font-size:11px;fill:#555">Single klaut Partner</text>
+    <circle cx="254" cy="344" r="8" fill="#fff27a"/>
+    <circle cx="254" cy="344" r="4.5" fill="#fff" stroke="#141414" stroke-width="1.6"/>
+    <line x1="254" y1="349" x2="254" y2="360" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="254" y1="360" x2="250" y2="368" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="254" y1="360" x2="258" y2="368" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="248" y1="354" x2="260" y2="354" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="266" y1="354" x2="282" y2="354" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/><path d="M277.6 351.7L282 354L277.6 356.3" fill="none" stroke="#141414" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="298" cy="344" r="4.5" fill="#fff" stroke="#141414" stroke-width="1.6"/>
+    <line x1="298" y1="349" x2="298" y2="360" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="298" y1="360" x2="294" y2="368" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="298" y1="360" x2="302" y2="368" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <circle cx="318" cy="344" r="4.5" fill="#fff" stroke="#141414" stroke-width="1.6"/>
+    <line x1="318" y1="349" x2="318" y2="360" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="318" y1="360" x2="314" y2="368" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="318" y1="360" x2="322" y2="368" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="292" y1="354" x2="324" y2="354" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+    <rect x="0" y="386" width="342" height="100" rx="12" fill="none" stroke="#bbb" stroke-width="1.4"/>
+    <rect x="10" y="396" width="82" height="20" rx="10" fill="#141414"/><text x="51.0" y="410.5" text-anchor="middle" style="font-size:12px;fill:#fff;font-weight:800">3 Abbruch</text>
+    <text x="102" y="411" style="font-size:12px;fill:#555">2 Radikale treffen sich → Stopp</text>
+    <text x="14" y="436" style="font-size:13.5px;fill:#141414;font-weight:800"><tspan style="fill:#a33a1f">Br</tspan><tspan style="fill:#2f5d8a;stroke:#fff27a;stroke-width:6px;paint-order:stroke;stroke-linejoin:round;font-weight:800"> •</tspan> + <tspan style="fill:#2f5d8a;stroke:#fff27a;stroke-width:6px;paint-order:stroke;stroke-linejoin:round;font-weight:800">• </tspan><tspan style="fill:#a33a1f">Br</tspan> → <tspan style="fill:#a33a1f">Br</tspan><tspan dy="4.0" style="fill:#a33a1f;font-size:11px">2</tspan></text>
+    <text x="14" y="456" style="font-size:13.5px;fill:#141414;font-weight:800"><tspan style="fill:#2f5d8a;stroke:#fff27a;stroke-width:6px;paint-order:stroke;stroke-linejoin:round;font-weight:800">• </tspan>CH<tspan dy="4.0" style="font-size:11px">3</tspan><tspan dy="-4.0"> + </tspan><tspan style="fill:#a33a1f">Br</tspan><tspan style="fill:#2f5d8a;stroke:#fff27a;stroke-width:6px;paint-order:stroke;stroke-linejoin:round;font-weight:800"> •</tspan> → CH<tspan dy="4.0" style="font-size:11px">3</tspan><tspan dy="-4.0" style="fill:#a33a1f">Br</tspan></text>
+    <text x="14" y="476" style="font-size:13.5px;fill:#141414;font-weight:800"><tspan style="fill:#2f5d8a;stroke:#fff27a;stroke-width:6px;paint-order:stroke;stroke-linejoin:round;font-weight:800">• </tspan>CH<tspan dy="4.0" style="font-size:11px">3</tspan><tspan dy="-4.0"> + </tspan><tspan style="fill:#2f5d8a;stroke:#fff27a;stroke-width:6px;paint-order:stroke;stroke-linejoin:round;font-weight:800">• </tspan>CH<tspan dy="4.0" style="font-size:11px">3</tspan><tspan dy="-4.0"> → C</tspan><tspan dy="4.0" style="font-size:11px">2</tspan><tspan dy="-4.0">H</tspan><tspan dy="4.0" style="font-size:11px">6</tspan><tspan dy="-4.0"> </tspan><tspan style="font-weight:400;fill:#555;font-size:13px">(Ethan)</tspan></text>
+    <circle cx="262" cy="442" r="5.5" fill="#fff27a"/><circle cx="262" cy="442" r="2.6" fill="#2f5d8a"/>
+    <circle cx="280" cy="442" r="5.5" fill="#fff27a"/><circle cx="280" cy="442" r="2.6" fill="#2f5d8a"/>
+    <line x1="290" y1="442" x2="306" y2="442" stroke="#141414" stroke-width="1.8" stroke-linecap="round"/><path d="M300.7 439.2L306 442L300.7 444.8" fill="none" stroke="#141414" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="318" cy="437" r="2.6" fill="#2f5d8a"/>
+    <circle cx="318" cy="447" r="2.6" fill="#2f5d8a"/>
+    <text x="292" y="466" text-anchor="middle" style="font-size:11.5px;fill:#555">Paar = Bindung</text>
+    <rect x="0" y="494" width="342" height="38" rx="10" fill="#fff27a" stroke="#141414" stroke-width="1.6"/>
+    <text x="171" y="518" text-anchor="middle" style="font-size:14.5px;fill:#141414;font-weight:800">Gesamt: CH<tspan dy="4.3" style="font-size:11px">4</tspan><tspan dy="-4.3"> + </tspan><tspan style="fill:#a33a1f">Br</tspan><tspan dy="4.3" style="fill:#a33a1f;font-size:11px">2</tspan><tspan dy="-4.3"> </tspan><tspan style="font-weight:400;fill:#555;font-size:13px">—Licht→</tspan> CH<tspan dy="4.3" style="font-size:11px">3</tspan><tspan dy="-4.3" style="fill:#a33a1f">Br</tspan> + H<tspan style="fill:#a33a1f">Br</tspan></text>
+  </svg>
+  <ul>
+    <li><mark>Start → Kette → Abbruch</mark></li>
+    <li><mark class="p">Kette läuft weiter</mark>, weil Br• immer neu entsteht</li>
+  </ul>
+</article></div></section>
+<section class="slide" id="k12"><div class="fit"><article class="card" style="--tm:#dccbff">
+  <span class="no">12/12</span>
+  <div class="hd"><h2>Halogenalkane benennen</h2></div>
+  <svg viewBox="0 0 342 500" role="img" aria-label="Halogenalkane benennen: Brompropan-Isomere, Vorsilben, Beispiele, Regeln">
+    <line x1="36" y1="54" x2="134" y2="54" stroke="#fff27a" stroke-width="22" stroke-linecap="round"/>
+    <line x1="54" y1="54" x2="76" y2="54" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="94" y1="54" x2="116" y2="54" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="45" y="60.5" text-anchor="middle" style="font-size:18px;fill:#141414;font-weight:800">C</text>
+    <text x="85" y="60.5" text-anchor="middle" style="font-size:18px;fill:#141414;font-weight:800">C</text>
+    <text x="125" y="60.5" text-anchor="middle" style="font-size:18px;fill:#141414;font-weight:800">C</text>
+    <text x="45" y="35" text-anchor="middle" style="font-size:12.5px;fill:#555;font-weight:800">1</text>
+    <text x="85" y="35" text-anchor="middle" style="font-size:12.5px;fill:#555;font-weight:800">2</text>
+    <text x="125" y="35" text-anchor="middle" style="font-size:12.5px;fill:#555;font-weight:800">3</text>
+    <line x1="45" y1="63" x2="45" y2="77" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="27" y="79" width="36" height="24" rx="7" fill="#f6e0d8" stroke="#a33a1f" stroke-width="1.8"/>
+    <text x="45" y="96" text-anchor="middle" style="font-size:15px;fill:#a33a1f;font-weight:800">Br</text>
+    <text x="85" y="124" text-anchor="middle" style="font-size:14px;fill:#141414;font-weight:800"><tspan style="fill:#a33a1f">1</tspan>-Brompropan</text>
+    <line x1="208" y1="54" x2="306" y2="54" stroke="#fff27a" stroke-width="22" stroke-linecap="round"/>
+    <line x1="226" y1="54" x2="248" y2="54" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="266" y1="54" x2="288" y2="54" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="217" y="60.5" text-anchor="middle" style="font-size:18px;fill:#141414;font-weight:800">C</text>
+    <text x="257" y="60.5" text-anchor="middle" style="font-size:18px;fill:#141414;font-weight:800">C</text>
+    <text x="297" y="60.5" text-anchor="middle" style="font-size:18px;fill:#141414;font-weight:800">C</text>
+    <text x="217" y="35" text-anchor="middle" style="font-size:12.5px;fill:#555;font-weight:800">1</text>
+    <text x="257" y="35" text-anchor="middle" style="font-size:12.5px;fill:#555;font-weight:800">2</text>
+    <text x="297" y="35" text-anchor="middle" style="font-size:12.5px;fill:#555;font-weight:800">3</text>
+    <line x1="257" y1="63" x2="257" y2="77" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="239" y="79" width="36" height="24" rx="7" fill="#f6e0d8" stroke="#a33a1f" stroke-width="1.8"/>
+    <text x="257" y="96" text-anchor="middle" style="font-size:15px;fill:#a33a1f;font-weight:800">Br</text>
+    <text x="257" y="124" text-anchor="middle" style="font-size:14px;fill:#141414;font-weight:800"><tspan style="fill:#a33a1f">2</tspan>-Brompropan</text>
+    <text x="171" y="62" text-anchor="middle" style="font-size:28px;fill:#c0392b;font-weight:800">≠</text>
+    <text x="171" y="80" text-anchor="middle" style="font-size:11.5px;fill:#555">andere</text>
+    <text x="171" y="93" text-anchor="middle" style="font-size:11.5px;fill:#555">Stoffe</text>
+    <text x="0" y="150" style="font-size:13px;fill:#141414;font-weight:800">Baukasten: Halogen = Vorsilbe</text>
+    <rect x="0" y="158" width="78" height="38" rx="8" fill="#f2f2f2" stroke="#141414" stroke-width="1.6"/>
+    <text x="39" y="176" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">Fluor-</text>
+    <text x="39" y="191" text-anchor="middle" style="font-size:12px;fill:#141414;font-weight:800">F</text>
+    <rect x="88" y="158" width="78" height="38" rx="8" fill="#e3f2e4" stroke="#2e7d32" stroke-width="1.6"/>
+    <text x="127" y="176" text-anchor="middle" style="font-size:15px;fill:#2e7d32;font-weight:800">Chlor-</text>
+    <text x="127" y="191" text-anchor="middle" style="font-size:12px;fill:#2e7d32;font-weight:800">Cl</text>
+    <rect x="176" y="158" width="78" height="38" rx="8" fill="#f6e0d8" stroke="#a33a1f" stroke-width="1.6"/>
+    <text x="215" y="176" text-anchor="middle" style="font-size:15px;fill:#a33a1f;font-weight:800">Brom-</text>
+    <text x="215" y="191" text-anchor="middle" style="font-size:12px;fill:#a33a1f;font-weight:800">Br</text>
+    <rect x="264" y="158" width="78" height="38" rx="8" fill="#f2f2f2" stroke="#141414" stroke-width="1.6"/>
+    <text x="303" y="176" text-anchor="middle" style="font-size:15px;fill:#141414;font-weight:800">Iod-</text>
+    <text x="303" y="191" text-anchor="middle" style="font-size:12px;fill:#141414;font-weight:800">I</text>
+    <line x1="57" y1="224" x2="57" y2="238" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="57" y1="254" x2="57" y2="268" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="36.5" y1="246" x2="49.5" y2="246" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="65" y1="246" x2="76" y2="246" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="57" y="251.8" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800">C</text>
+    <text x="57" y="221.4" text-anchor="middle" style="font-size:15px;fill:#7d7d7d;font-weight:800">H</text>
+    <text x="57" y="281.4" text-anchor="middle" style="font-size:15px;fill:#7d7d7d;font-weight:800">H</text>
+    <text x="29" y="251.4" text-anchor="middle" style="font-size:15px;fill:#7d7d7d;font-weight:800">H</text>
+    <text x="88" y="251.4" text-anchor="middle" style="font-size:15px;fill:#a33a1f;font-weight:800">Br</text>
+    <line x1="163" y1="246" x2="179" y2="246" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="155" y1="224" x2="155" y2="238" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="155" y1="254" x2="155" y2="268" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="187" y1="224" x2="187" y2="238" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="187" y1="254" x2="187" y2="268" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="138" y1="246" x2="147" y2="246" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="195" y1="246" x2="204" y2="246" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="155" y="251.8" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800">C</text>
+    <text x="187" y="251.8" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800">C</text>
+    <text x="155" y="221.4" text-anchor="middle" style="font-size:15px;fill:#7d7d7d;font-weight:800">H</text>
+    <text x="155" y="281.4" text-anchor="middle" style="font-size:15px;fill:#7d7d7d;font-weight:800">H</text>
+    <text x="187" y="221.4" text-anchor="middle" style="font-size:15px;fill:#7d7d7d;font-weight:800">H</text>
+    <text x="187" y="281.4" text-anchor="middle" style="font-size:15px;fill:#7d7d7d;font-weight:800">H</text>
+    <text x="127" y="251.4" text-anchor="middle" style="font-size:15px;fill:#2e7d32;font-weight:800">Cl</text>
+    <text x="215" y="251.4" text-anchor="middle" style="font-size:15px;fill:#2e7d32;font-weight:800">Cl</text>
+    <line x1="285" y1="224" x2="285" y2="238" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="285" y1="254" x2="285" y2="268" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="267" y1="246" x2="277" y2="246" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="293" y1="246" x2="303" y2="246" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="285" y="251.8" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800">C</text>
+    <text x="285" y="221.4" text-anchor="middle" style="font-size:15px;fill:#7d7d7d;font-weight:800">H</text>
+    <text x="257" y="251.4" text-anchor="middle" style="font-size:15px;fill:#2e7d32;font-weight:800">Cl</text>
+    <text x="313" y="251.4" text-anchor="middle" style="font-size:15px;fill:#2e7d32;font-weight:800">Cl</text>
+    <text x="285" y="281.4" text-anchor="middle" style="font-size:15px;fill:#2e7d32;font-weight:800">Cl</text>
+    <text x="57" y="298" text-anchor="middle" style="font-size:12.5px;fill:#141414;font-weight:800">Brommethan</text>
+    <text x="57" y="312" text-anchor="middle" style="font-size:12px;fill:#555">CH<tspan dy="3.6" style="font-size:11px">3</tspan><tspan dy="-3.6" style="fill:#a33a1f">Br</tspan></text>
+    <text x="171" y="298" text-anchor="middle" style="font-size:12.5px;fill:#141414;font-weight:800">1,2-Dichlorethan</text>
+    <text x="171" y="312" text-anchor="middle" style="font-size:12px;fill:#555">C<tspan dy="3.6" style="font-size:11px">2</tspan><tspan dy="-3.6">H</tspan><tspan dy="3.6" style="font-size:11px">4</tspan><tspan dy="-3.6" style="fill:#2e7d32">Cl</tspan><tspan dy="3.6" style="fill:#2e7d32;font-size:11px">2</tspan></text>
+    <text x="285" y="298" text-anchor="middle" style="font-size:12.5px;fill:#141414;font-weight:800">Trichlormethan</text>
+    <text x="285" y="312" text-anchor="middle" style="font-size:12px;fill:#555">CH<tspan style="fill:#2e7d32">Cl</tspan><tspan dy="3.6" style="fill:#2e7d32;font-size:11px">3</tspan></text>
+    <line x1="70" y1="334" x2="70" y2="348" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="70" y1="364" x2="70" y2="378" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="52" y1="356" x2="62" y2="356" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="78" y1="356" x2="88" y2="356" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="70" y="361.8" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800">C</text>
+    <text x="70" y="331.4" text-anchor="middle" style="font-size:15px;fill:#2e7d32;font-weight:800">Cl</text>
+    <text x="70" y="391.4" text-anchor="middle" style="font-size:15px;fill:#2e7d32;font-weight:800">Cl</text>
+    <text x="41" y="361.4" text-anchor="middle" style="font-size:15px;fill:#2e7d32;font-weight:800">Cl</text>
+    <text x="99" y="361.4" text-anchor="middle" style="font-size:15px;fill:#2e7d32;font-weight:800">Cl</text>
+    <line x1="232" y1="334" x2="232" y2="348" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="232" y1="364" x2="232" y2="376" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="212" y1="356" x2="224" y2="356" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="240" y1="356" x2="250" y2="356" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="232" y="361.8" text-anchor="middle" style="font-size:16px;fill:#141414;font-weight:800">C</text>
+    <text x="232" y="331.4" text-anchor="middle" style="font-size:15px;fill:#a33a1f;font-weight:800">Br</text>
+    <text x="208" y="361.5" text-anchor="end" style="font-size:15px;fill:#141414;font-weight:800"><tspan style="fill:#7d7d7d">H</tspan><tspan dy="4.5" style="fill:#7d7d7d;font-size:11px">3</tspan><tspan dy="-4.5">C</tspan></text>
+    <text x="254" y="361.5" style="font-size:15px;fill:#141414;font-weight:800">C<tspan style="fill:#7d7d7d">H</tspan><tspan dy="4.5" style="fill:#7d7d7d;font-size:11px">3</tspan></text>
+    <text x="226.5" y="392" style="font-size:15px;fill:#141414;font-weight:800">C<tspan style="fill:#7d7d7d">H</tspan><tspan dy="4.5" style="fill:#7d7d7d;font-size:11px">3</tspan></text>
+    <text x="70" y="412" text-anchor="middle" style="font-size:12.5px;fill:#141414;font-weight:800">Tetrachlormethan</text>
+    <text x="70" y="426" text-anchor="middle" style="font-size:12px;fill:#555">C<tspan style="fill:#2e7d32">Cl</tspan><tspan dy="3.6" style="fill:#2e7d32;font-size:11px">4</tspan></text>
+    <text x="232" y="412" text-anchor="middle" style="font-size:12.5px;fill:#141414;font-weight:800">2-<tspan style="fill:#a33a1f">Brom</tspan>-2-methylpropan</text>
+    <text x="232" y="426" text-anchor="middle" style="font-size:12px;fill:#555">C<tspan dy="3.6" style="font-size:11px">4</tspan><tspan dy="-3.6">H</tspan><tspan dy="3.6" style="font-size:11px">9</tspan><tspan dy="-3.6" style="fill:#a33a1f">Br</tspan></text>
+    <line x1="20" y1="446" x2="336" y2="446" stroke="#141414" stroke-width="2" stroke-linecap="round"/><path d="M329.8 442.7L336 446L329.8 449.3" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="32" cy="446" r="10" fill="#fff" stroke="#141414" stroke-width="2"/>
+    <text x="32" y="450.3" text-anchor="middle" style="font-size:12px;fill:#141414;font-weight:800">1</text>
+    <text x="32" y="472" text-anchor="middle" style="font-size:11.5px;fill:#141414;font-weight:800">Nummer</text>
+    <text x="32" y="485" text-anchor="middle" style="font-size:11.5px;fill:#333">der Stelle</text>
+    <circle cx="102" cy="446" r="10" fill="#fff" stroke="#141414" stroke-width="2"/>
+    <text x="102" y="450.3" text-anchor="middle" style="font-size:12px;fill:#141414;font-weight:800">2</text>
+    <text x="102" y="472" text-anchor="middle" style="font-size:11.5px;fill:#141414;font-weight:800">Halogen als</text>
+    <text x="102" y="485" text-anchor="middle" style="font-size:11.5px;fill:#333">Vorsilbe</text>
+    <circle cx="172" cy="446" r="10" fill="#fff" stroke="#141414" stroke-width="2"/>
+    <text x="172" y="450.3" text-anchor="middle" style="font-size:12px;fill:#141414;font-weight:800">3</text>
+    <text x="172" y="472" text-anchor="middle" style="font-size:11.5px;fill:#141414;font-weight:800">mehrere:</text>
+    <text x="172" y="485" text-anchor="middle" style="font-size:11.5px;fill:#333">di/tri/</text>
+    <text x="172" y="498" text-anchor="middle" style="font-size:11.5px;fill:#333">tetra</text>
+    <circle cx="244" cy="446" r="10" fill="#fff" stroke="#141414" stroke-width="2"/>
+    <text x="244" y="450.3" text-anchor="middle" style="font-size:12px;fill:#141414;font-weight:800">4</text>
+    <text x="244" y="472" text-anchor="middle" style="font-size:11.5px;fill:#141414;font-weight:800">alphabetisch</text>
+    <text x="244" y="485" text-anchor="middle" style="font-size:11.5px;fill:#333">Brom vor</text>
+    <text x="244" y="498" text-anchor="middle" style="font-size:11.5px;fill:#333">Methyl</text>
+    <circle cx="312" cy="446" r="10" fill="#fff" stroke="#141414" stroke-width="2"/>
+    <text x="312" y="450.3" text-anchor="middle" style="font-size:12px;fill:#141414;font-weight:800">5</text>
+    <text x="312" y="472" text-anchor="middle" style="font-size:11.5px;fill:#141414;font-weight:800">kleinste</text>
+    <text x="312" y="485" text-anchor="middle" style="font-size:11.5px;fill:#333">Nummern</text>
+  </svg>
+  <ul>
+    <li><mark class="p">Nummer nie vergessen</mark>: 1- und 2-Brompropan sind verschiedene Stoffe</li>
+    <li><a class="lk" href="#k7"><mark class="b">Stellungsisomere, Karte 7</mark></a></li>
+  </ul>
+</article></div></section>
+</main>
+<nav class="bar" aria-label="Karten blättern">
+  <button type="button" id="prev" aria-label="Vorherige Karte">‹</button>
+  <div class="cnt" id="cnt" aria-live="polite">Karte 1 von 12<span>Chemie · KA 1 · 17.12.2026</span></div>
+  <button type="button" id="next" aria-label="Nächste Karte">›</button>
+</nav>
+<script>
+{
+const root=document.documentElement,track=document.getElementById("track"),cnt=document.getElementById("cnt");
+const prev=document.getElementById("prev"),next=document.getElementById("next");
+const slides=[...document.querySelectorAll(".slide")],N=slides.length;
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let sw=innerWidth,idx=0;
+function fit(){
+  const th=track.clientHeight-20,tw=document.documentElement.clientWidth,phone=tw<700;
+  const s=Math.max(.4,Math.min(th/780,(tw-(phone?20:60))/390,1.25));
+  sw=phone?tw:Math.round(390*s+36);
+  root.style.setProperty("--s",s.toFixed(4));
+  root.style.setProperty("--sw",sw+"px");
+  track.scrollLeft=idx*sw;
+}
+function show(){
+  cnt.firstChild.textContent=`Karte ${idx+1} von ${N}`;
+  prev.disabled=idx===0;next.disabled=idx===N-1;
+}
+function go(i){idx=Math.max(0,Math.min(N-1,i));track.scrollTo({left:idx*sw,behavior:RM?"auto":"smooth"});show()}
+let raf=0;
+track.addEventListener("scroll",()=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{const i=Math.round(track.scrollLeft/sw);if(i!==idx){idx=Math.max(0,Math.min(N-1,i));show()}})});
+prev.addEventListener("click",()=>go(idx-1));
+next.addEventListener("click",()=>go(idx+1));
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();go(idx+1)}else if(e.key==="ArrowLeft"){e.preventDefault();go(idx-1)}});
+document.querySelectorAll("a.lk").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();const t=slides.findIndex(s=>"#"+s.id===a.getAttribute("href"));if(t>=0)go(t)}));
+const ro=new ResizeObserver(()=>fit());ro.observe(track);
+fit();show();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+}
+</script>
+</body>
+</html>
